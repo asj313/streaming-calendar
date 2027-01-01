@@ -1,736 +1,16 @@
 {
-  "last_updated": "2026-12-31T17:37:31.057511",
+  "last_updated": "2027-01-01T17:49:13.635126",
   "months": [
     {
-      "name": "December",
-      "year": 2026
+      "name": "January",
+      "year": 2027
     },
     {
-      "name": "January",
+      "name": "February",
       "year": 2027
     }
   ],
   "releases": [
-    {
-      "title": "Christmas At The Kringles",
-      "date": "2026-12-01",
-      "platform": "VOD/Digital",
-      "synopsis": "The Seversons, a family of three living in smalltown suburbia, whose next-door neighbors, the Kringles, have one minor quirk: They celebrate Christmas all year round. Mark and Julie Severson have mixed feelings about how much time their son, Bobby, spends at the Kringles\u2019. But it\u2019s not until he goes missing within the confines of the Kringles\u2019 home that they realize their neighbors\u2014and their religion\u2014aren\u2019t what they seemed. The couple will embark on a life-and-death journey to find their son that not only tests who they are, but who they want to become.",
-      "type": "streaming",
-      "letterboxd_rating": 1.93,
-      "letterboxd_url": "https://letterboxd.com/film/christmas-at-the-kringles/",
-      "poster": "https://image.tmdb.org/t/p/w154/oVxkhheRVWSacimUZBuMemQX85E.jpg"
-    },
-    {
-      "title": "The Deputy",
-      "date": "2026-12-01",
-      "platform": "Paramount+",
-      "synopsis": "Chief Kreuger (William H. Macy) assigns rookie Deputy Toby Sawyer (Duke Nicholson) to guard a dead body. But when the corpse vanishes, Toby launches a frantic search that unearths decades of small-town rot. Pressured to look the other way, Toby finds a lone ally in Deputy Amanda Jackson (Tiffany Haddish) and sets his sights to unravel a lethal web of corruption to clear his name in a town where secrets stay buried.",
-      "type": "streaming",
-      "letterboxd_rating": 2.91,
-      "letterboxd_url": "https://letterboxd.com/film/the-deputy-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/qL654LNOfBu49e12jnnQIv6mny.jpg"
-    },
-    {
-      "title": "Mutiny",
-      "date": "2026-12-01",
-      "platform": "Starz",
-      "synopsis": "In MUTINY, after witnessing his billionaire boss\u2019s murder and being framed for the crime, Cole Reed (Jason Statham) boards a cargo ship on a one-man crusade to avenge his boss\u2019 death only to discover an international conspiracy.",
-      "type": "streaming",
-      "letterboxd_rating": 2.53,
-      "letterboxd_url": "https://letterboxd.com/film/mutiny-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/pu2VxGlpGwffOx292w18b1tv96j.jpg"
-    },
-    {
-      "title": "Street Fighter",
-      "date": "2026-12-01",
-      "platform": "VOD/Digital",
-      "synopsis": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don\u2019t, it\u2019s GAME OVER!",
-      "type": "streaming",
-      "letterboxd_rating": 2.69,
-      "letterboxd_url": "https://letterboxd.com/film/street-fighter-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
-    },
-    {
-      "title": "Trust Me Im A Doctor",
-      "date": "2026-12-01",
-      "platform": "VOD/Digital",
-      "synopsis": "The life of Dr. Sandeep Kapoor was turned upside down when he\u2019s implicated in the wrongful death trial of one-time Playboy centerfold Anna Nicole Smith.",
-      "type": "streaming",
-      "letterboxd_rating": 3.14,
-      "letterboxd_url": "https://letterboxd.com/film/trust-me-im-a-doctor/",
-      "poster": "https://image.tmdb.org/t/p/w154/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg"
-    },
-    {
-      "title": "Whalefall",
-      "date": "2026-12-01",
-      "platform": "VOD/Digital",
-      "synopsis": "Following the death of his father (Josh Brolin), Jay Gardiner (Austin Abrams) goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
-      "type": "streaming",
-      "letterboxd_rating": 3.17,
-      "letterboxd_url": "https://letterboxd.com/film/whalefall/",
-      "poster": "https://image.tmdb.org/t/p/w154/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"
-    },
-    {
-      "title": "Verity",
-      "date": "2026-12-01",
-      "platform": "MGM+",
-      "synopsis": "Lowen Ashleigh gets hired by Jeremy Crawford to ghostwrite novels for his bestselling author wife Verity, who\u2019s unable to finish after an accident. Lowen uncovers Verity\u2019s disturbing truths while residing at the Crawfords\u2019 home to work.",
-      "type": "streaming",
-      "letterboxd_rating": 2.6,
-      "letterboxd_url": "https://letterboxd.com/film/verity-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg"
-    },
-    {
-      "title": "La Bola Negra",
-      "date": "2026-12-02",
-      "platform": "Netflix",
-      "synopsis": "Set across three timelines \u2014 Republican Spain in 1932, the Civil War in 1937, and contemporary Spain in 2017 \u2014 the film follows a constellation of interconnected lives centered on three young men, whose emotional and political echoes gradually reveal themselves.",
-      "type": "streaming",
-      "letterboxd_rating": 4.44,
-      "letterboxd_url": "https://letterboxd.com/film/la-bola-negra/",
-      "poster": "https://image.tmdb.org/t/p/w154/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg"
-    },
-    {
-      "title": "In A Holidaze",
-      "date": "2026-12-02",
-      "platform": "Netflix",
-      "synopsis": "After making a romantic mistake of epic proportions, a directionless twentysomething finds herself trapped in a holiday time loop, forced to relive the same Christmas at her family\u2019s cabin until she discovers what truly makes her happy.",
-      "type": "streaming",
-      "letterboxd_rating": 2.19,
-      "letterboxd_url": "https://letterboxd.com/film/in-a-holidaze/",
-      "poster": "https://image.tmdb.org/t/p/w154/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
-    },
-    {
-      "title": "The Man With The Bag",
-      "date": "2026-12-02",
-      "platform": "Prime Video",
-      "synopsis": "After Santa\u2019s magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
-      "type": "streaming",
-      "letterboxd_rating": 2.25,
-      "letterboxd_url": "https://letterboxd.com/film/the-man-with-the-bag/",
-      "poster": "https://image.tmdb.org/t/p/w154/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg"
-    },
-    {
-      "title": "By Any Means",
-      "date": "2026-12-03",
-      "platform": "Paramount+",
-      "synopsis": "A volatile partnership between a hardened mafia hitman and a young Black FBI agent are forced into an uneasy alliance to track down those responsible for the killing of civil rights leaders \u2014 uncovering a conspiracy that tests the limits of justice, loyalty and survival.",
-      "type": "streaming",
-      "letterboxd_rating": 3.09,
-      "letterboxd_url": "https://letterboxd.com/film/by-any-means-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg"
-    },
-    {
-      "title": "The Dog Stars",
-      "date": "2026-12-03",
-      "platform": "Hulu",
-      "synopsis": "After the world\u2019s population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he\u2019s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
-      "type": "streaming",
-      "letterboxd_rating": 2.78,
-      "letterboxd_url": "https://letterboxd.com/film/the-dog-stars/",
-      "poster": "https://image.tmdb.org/t/p/w154/5O616X9vmRzQdB68PHzBewPittd.jpg"
-    },
-    {
-      "title": "14Th",
-      "date": "2026-12-04",
-      "platform": "Netflix",
-      "synopsis": "Revolves around the equal protection and citizenship-focused 14th amendment, which was ratified in 1868 in the turbulent era of Reconstruction and has been a contentious part of the American body politic ever since.",
-      "type": "streaming",
-      "letterboxd_rating": 3.5,
-      "letterboxd_url": "https://letterboxd.com/film/14th/",
-      "poster": "https://image.tmdb.org/t/p/w154/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg"
-    },
-    {
-      "title": "Dreamquil",
-      "date": "2026-12-04",
-      "platform": "VOD/Digital",
-      "synopsis": "In a near future where poor air quality forces people into virtual lives, a dissatisfied mother joins a digital wellness retreat, only to return home and discover that a robotic replacement has taken her place, leading to a sinister mystery.",
-      "type": "streaming",
-      "letterboxd_rating": 2.7,
-      "letterboxd_url": "https://letterboxd.com/film/dreamquil/",
-      "poster": "https://image.tmdb.org/t/p/w154/gW1P8hhBisLO1Yy6PpupdQEjYK1.jpg"
-    },
-    {
-      "title": "I Want Your Sex",
-      "date": "2026-12-04",
-      "platform": "HBO Max",
-      "synopsis": "When fresh-faced Elliot lands an exciting job for renowned artist, icon and provocateur Erika Tracy, his fantasies come true as Erika taps him to become her sexual muse. But Elliot soon finds himself out of his depth as Erika takes him on a journey more profound than he ever could have imagined, into a world of sex, obsession, power, betrayal and murder.",
-      "type": "streaming",
-      "letterboxd_rating": 3.12,
-      "letterboxd_url": "https://letterboxd.com/film/i-want-your-sex/",
-      "poster": "https://image.tmdb.org/t/p/w154/pR7SIX3AwqdoD96OI44oLG98e7g.jpg"
-    },
-    {
-      "title": "Long Days Journey Into Night",
-      "date": "2026-12-04",
-      "platform": "VOD/Digital",
-      "synopsis": "The Tyrone family are locked in a cycle of conflict and resentment. When youngest son Edmund returns home, he discovers his family in a state of collapse, struggling with addiction and illness, depending on and blaming one another in equal measure.",
-      "type": "streaming",
-      "letterboxd_rating": 3.81,
-      "letterboxd_url": "https://letterboxd.com/film/long-days-journey-into-night/",
-      "poster": "https://image.tmdb.org/t/p/w154/v7SiGIDOia5nSsOpMfC3KYUIjpP.jpg"
-    },
-    {
-      "title": "One Night Only",
-      "date": "2026-12-04",
-      "platform": "Peacock",
-      "synopsis": "Two strangers scramble to find someone to sleep with on the one night of the year when premarital sex is legal.",
-      "type": "streaming",
-      "letterboxd_rating": 2.7,
-      "letterboxd_url": "https://letterboxd.com/film/one-night-only-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg"
-    },
-    {
-      "title": "Sense And Sensibility",
-      "date": "2026-12-04",
-      "platform": "Peacock",
-      "synopsis": "Sisters Elinor and Marianne Dashwood must leave their Sussex estate and move in with a distant relative, facing romance and money troubles.",
-      "type": "streaming",
-      "letterboxd_rating": 3.94,
-      "letterboxd_url": "https://letterboxd.com/film/sense-and-sensibility-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/ySkfsMQxSVokn5zYavQByFDrzsy.jpg"
-    },
-    {
-      "title": "Unholy Night",
-      "date": "2026-12-04",
-      "platform": "Shudder",
-      "synopsis": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree. As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
-      "type": "streaming",
-      "letterboxd_rating": 2.45,
-      "letterboxd_url": "https://letterboxd.com/film/unholy-night-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/1DROYMk5RCQBHGPDmbMRSDinlEW.jpg"
-    },
-    {
-      "title": "Naza",
-      "date": "2026-12-07",
-      "platform": "VOD/Digital",
-      "synopsis": "In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel\u2019s calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.",
-      "type": "streaming",
-      "letterboxd_rating": 4.54,
-      "letterboxd_url": "https://letterboxd.com/film/naza/",
-      "poster": "https://image.tmdb.org/t/p/w154/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg"
-    },
-    {
-      "title": "Clayface",
-      "date": "2026-12-08",
-      "platform": "VOD/Digital",
-      "synopsis": "\u201cClayface\u201d unravels one man\u2019s horrifying descent from rising Hollywood star to revenge-filled monster in a story that explores the loss of one\u2019s identity and humanity, corrosive love, and the dark underbelly of scientific ambition.",
-      "type": "streaming",
-      "letterboxd_rating": 3.69,
-      "letterboxd_url": "https://letterboxd.com/film/clayface/",
-      "poster": "https://image.tmdb.org/t/p/w154/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"
-    },
-    {
-      "title": "Drummer Boy",
-      "date": "2026-12-08",
-      "platform": "VOD/Digital",
-      "synopsis": "As America\u2019s fight for independence begins, a young drummer boy, an enslaved woman, and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
-      "type": "streaming",
-      "letterboxd_rating": 2.78,
-      "letterboxd_url": "https://letterboxd.com/film/drummer-boy/",
-      "poster": "https://image.tmdb.org/t/p/w154/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg"
-    },
-    {
-      "title": "Klara And The Sun",
-      "date": "2026-12-08",
-      "platform": "VOD/Digital",
-      "synopsis": "Based on the bestselling novel from Nobel Prize-winner Kazuo Ishiguro and written and directed by Academy-Award\u00ae winner Taika Waititi (Jojo Rabbit), Klara and the Sun introduces audiences to Klara (Jenna Ortega), an Artificial Friend who wants nothing more than to find the perfect home. When Klara meets Josie (Mia Tharia), each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother (Amy Adams) and they\u2019ve suffered great loss, but Klara\u2019s innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie\u2019s complicated world.",
-      "type": "streaming",
-      "letterboxd_rating": 3.04,
-      "letterboxd_url": "https://letterboxd.com/film/klara-and-the-sun/",
-      "poster": "https://image.tmdb.org/t/p/w154/xqovj2p6HRsgHxN81qYAYF4StgM.jpg"
-    },
-    {
-      "title": "Wildwood",
-      "date": "2026-12-08",
-      "platform": "VOD/Digital",
-      "synopsis": "Prue and her classmate Curtis are drawn into a forbidden magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to save Prue\u2019s kidnapped baby brother, Mac, from the crows led by a mysterious woman named Alexandra.",
-      "type": "streaming",
-      "letterboxd_rating": 4.34,
-      "letterboxd_url": "https://letterboxd.com/film/wildwood-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"
-    },
-    {
-      "title": "Bad Day",
-      "date": "2026-12-11",
-      "platform": "Netflix",
-      "synopsis": "A single mom fights to keep one little promise to her daughter on the absolute worst day of her life.",
-      "type": "streaming",
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/bad-day-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg"
-    },
-    {
-      "title": "Blue Film",
-      "date": "2026-12-11",
-      "platform": "Sundance Now",
-      "synopsis": "Drawn by the promise of easy money and anonymous sex, queer camboy Aaron Eagle is shocked to discover a personal connection with the mysterious stranger who has paid for his company. Over the course of one night, the two men engage in a war of words and emotions as they wrestle with the impact of a tainted and shared past.",
-      "type": "streaming",
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/blue-film/",
-      "poster": "https://image.tmdb.org/t/p/w154/7yqMtaRMPgntGcDtYySv7XfTsDB.jpg"
-    },
-    {
-      "title": "In Waves",
-      "date": "2026-12-11",
-      "platform": "Netflix",
-      "synopsis": "In Los Angeles, AJ, a shy teenager, meets Kristen. She lives for surfing; he loves skateboarding and drawing. They fall madly in love, and a happy future seems within reach. But everything changes when Kristen faces a sudden illness. Together, they face adversity, driven by the strength of their love, their friends, and their newly shared passion for surfing and the ocean.",
-      "type": "streaming",
-      "letterboxd_rating": 3.79,
-      "letterboxd_url": "https://letterboxd.com/film/in-waves/",
-      "poster": "https://image.tmdb.org/t/p/w154/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg"
-    },
-    {
-      "title": "Jean Michel Basquiat",
-      "date": "2026-12-11",
-      "platform": "Netflix",
-      "synopsis": "Jean-Michel Basquiat is a reclamation of what has been lost in the legacy of a globally renowned artist. Through untold memories from close friends and family, never-before-seen works, and rare archival imagery, this film demystifies the story of Basquiat and discovers the man behind it all, Jean-Michel.",
-      "type": "streaming",
-      "letterboxd_rating": 3.72,
-      "letterboxd_url": "https://letterboxd.com/film/jean-michel-basquiat/",
-      "poster": "https://image.tmdb.org/t/p/w154/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg"
-    },
-    {
-      "title": "Just Play Dead",
-      "date": "2026-12-11",
-      "platform": "Hulu",
-      "synopsis": "A criminal mastermind (Samuel L. Jackson) plans to fake his death for insurance money while framing his wife\u2019s lover. His wife (Eva Green) plots to kill him for real and take it all. Both race to outmaneuver each other in a deadly battle of wits.",
-      "type": "streaming",
-      "letterboxd_rating": 1.95,
-      "letterboxd_url": "https://letterboxd.com/film/just-play-dead/",
-      "poster": "https://image.tmdb.org/t/p/w154/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg"
-    },
-    {
-      "title": "Practical Magic 2",
-      "date": "2026-12-11",
-      "platform": "HBO Max",
-      "synopsis": "Starring Sandra Bullock and Nicole Kidman, Practical Magic 2 returns to a world steeped in moonlit mischief and powerful ancestral magic, as the Owens sisters must confront the dark curse that threatens to unravel their family once and for all in a must-see cinematic event of fun, magic and mayhem.",
-      "type": "streaming",
-      "letterboxd_rating": 2.76,
-      "letterboxd_url": "https://letterboxd.com/film/practical-magic-2/",
-      "poster": "https://image.tmdb.org/t/p/w154/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg"
-    },
-    {
-      "title": "Queen At Sea",
-      "date": "2026-12-11",
-      "platform": "VOD/Digital",
-      "synopsis": "As advanced dementia erodes an older woman\u2019s ability to communicate her inner life, her husband and daughter struggle to act in her best interests, navigating love and the fragile boundaries between care, protection and autonomy.",
-      "type": "streaming",
-      "letterboxd_rating": 3.84,
-      "letterboxd_url": "https://letterboxd.com/film/queen-at-sea/",
-      "poster": "https://image.tmdb.org/t/p/w154/ueYawr1nldKchzyP8Q9KJpn31SK.jpg"
-    },
-    {
-      "title": "Red Snow",
-      "date": "2026-12-11",
-      "platform": "Shudder",
-      "synopsis": "In Finland, sixteen-year-old emo teen Johanna dreams of a glittering Twilight vampire prince. What she gets instead is Martti \u2014 a balding, beer-bellied 49-year-old bloodsucker who slips into a Santa suit to gain entry to homes and devour entire families. When Johanna crosses paths with Martti on Christmas Eve, she thinks her dark fairy tale has come true. But instead of eternal romance, she finds herself trapped in a bloody and horrific nightmare of aging masculine toxicity, family trauma, and festive slaughter. By morning, the snow will turn red.",
-      "type": "streaming",
-      "letterboxd_rating": 2.81,
-      "letterboxd_url": "https://letterboxd.com/film/red-snow-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/xe43Kvbi10VSMeOgqblZfldTqA7.jpg"
-    },
-    {
-      "title": "Without Blood",
-      "date": "2026-12-14",
-      "platform": "Prime Video",
-      "synopsis": "Written, directed, and produced by Angelina Jolie, Without Blood is based on the acclaimed international bestselling novel by renowned Italian writer Alessandro Baricco. An unforgettable saga set in the aftermath of an unidentified conflict, it explores universal truths about war, trauma, memory, and healing.",
-      "type": "streaming",
-      "letterboxd_rating": 2.89,
-      "letterboxd_url": "https://letterboxd.com/film/without-blood/",
-      "poster": "https://image.tmdb.org/t/p/w154/mY3gIfwQAEjWcTvsyGjKlpMjRPn.jpg"
-    },
-    {
-      "title": "Batman Knightfall Part 2 Knightquest",
-      "date": "2026-12-15",
-      "platform": "VOD/Digital",
-      "synopsis": "Arkham Asylum\u2019s destruction releases Gotham\u2019s most dangerous criminals onto the streets. Batman must recapture them while being pushed to his breaking point, leading to an ultimate showdown with the formidable Bane.",
-      "type": "streaming",
-      "letterboxd_rating": 3.54,
-      "letterboxd_url": "https://letterboxd.com/film/batman-knightfall-part-2-knightquest/",
-      "poster": "https://image.tmdb.org/t/p/w154/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg"
-    },
-    {
-      "title": "Closure",
-      "date": "2026-12-15",
-      "platform": "VOD/Digital",
-      "synopsis": "After his teenage son goes missing, Daniel scours the depths of the Vistula River, torn between the dread of a fatal leap and the hope that his son may still be alive.",
-      "type": "streaming",
-      "letterboxd_rating": 3.58,
-      "letterboxd_url": "https://letterboxd.com/film/closure-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/zS3HfvWM0pq45gXgvnsUuuHs4EG.jpg"
-    },
-    {
-      "title": "Hershey",
-      "date": "2026-12-15",
-      "platform": "VOD/Digital",
-      "synopsis": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton\u2019s grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton\u2019s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America\u2019s children in need.",
-      "type": "streaming",
-      "letterboxd_rating": 2.64,
-      "letterboxd_url": "https://letterboxd.com/film/hershey/",
-      "poster": "https://image.tmdb.org/t/p/w154/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg"
-    },
-    {
-      "title": "Ken Russells The Devils",
-      "date": "2026-12-15",
-      "platform": "VOD/Digital",
-      "synopsis": "In 1634 France, charismatic Father Urbain Grandier becomes the target of a sexually obsessed nun\u2019s witchcraft accusations, which corrupt church and state officials are all too happy to exploit.\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
-      "type": "streaming",
-      "letterboxd_rating": 4.28,
-      "letterboxd_url": "https://letterboxd.com/film/ken-russells-the-devils/",
-      "poster": "https://image.tmdb.org/t/p/w154/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg"
-    },
-    {
-      "title": "Mouse",
-      "date": "2026-12-15",
-      "platform": "VOD/Digital",
-      "synopsis": "It\u2019s 2002, and best friends Minnie (Kupferer) and Callie (Coleman) are heading into their senior year of high school, with Minnie long living in the protective shadow of the charismatic and admired Callie. When their friendship is suddenly upended at the start of the summer, Minnie struggles to define her own identity and forms a complicated relationship with Callie\u2019s poised, attentive mother (Okonedo), pulling her further from her own chaotic home.",
-      "type": "streaming",
-      "letterboxd_rating": 4.01,
-      "letterboxd_url": "https://letterboxd.com/film/mouse-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg"
-    },
-    {
-      "title": "The Only Living Pickpocket In New York",
-      "date": "2026-12-15",
-      "platform": "VOD/Digital",
-      "synopsis": "Harry Lehman (John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily canceled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
-      "type": "streaming",
-      "letterboxd_rating": 3.48,
-      "letterboxd_url": "https://letterboxd.com/film/the-only-living-pickpocket-in-new-york/",
-      "poster": "https://image.tmdb.org/t/p/w154/zNh3rksFBTAGC426LBTwQlhehdB.jpg"
-    },
-    {
-      "title": "Paper Tiger",
-      "date": "2026-12-15",
-      "platform": "VOD/Digital",
-      "synopsis": "In 1986 New York, family man Irwin (Miles Teller) and his ex-cop brother, Gary, (Adam Driver) find themselves pulled into a dangerous confrontation with the Russian mafia after Irwin witnesses something he wasn\u2019t meant to see. As threats of violence escalate, Irwin struggles to protect his wife (Scarlett Johansson) and children, forcing Gary into an ultimatum to save those he loves.",
-      "type": "streaming",
-      "letterboxd_rating": 3.42,
-      "letterboxd_url": "https://letterboxd.com/film/paper-tiger-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
-    },
-    {
-      "title": "The Samurai And The Prisoner",
-      "date": "2026-12-15",
-      "platform": "The Criterion Channel",
-      "synopsis": "Based on Honobu Yonezawa\u2019s novel. Set in 16th century Japan, follows Lord Murashige Araki who, besieged in his castle, confronts mysterious crimes and allies with imprisoned strategist Kanbei Kuroda to uncover the truth.",
-      "type": "streaming",
-      "letterboxd_rating": 3.62,
-      "letterboxd_url": "https://letterboxd.com/film/the-samurai-and-the-prisoner/",
-      "poster": "https://image.tmdb.org/t/p/w154/1GWVlPM1v6k84LsmDkfDzLlGf0O.jpg"
-    },
-    {
-      "title": "Victorian Psycho",
-      "date": "2026-12-15",
-      "platform": "VOD/Digital",
-      "synopsis": "In 1858, an eccentric young governess, Winifred Notty, arrives at the remote gothic manor Ensor House. As Winifred assimilates, staff begin to inexplicably disappear, and the owners wonder if something is amiss about this new governess.",
-      "type": "streaming",
-      "letterboxd_rating": 2.85,
-      "letterboxd_url": "https://letterboxd.com/film/victorian-psycho/",
-      "poster": "https://image.tmdb.org/t/p/w154/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg"
-    },
-    {
-      "title": "Your Mother Your Mother Your Mother",
-      "date": "2026-12-15",
-      "platform": "MGM+",
-      "synopsis": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him \u2013 and the beliefs threatening to unravel within.",
-      "type": "streaming",
-      "letterboxd_rating": 3.82,
-      "letterboxd_url": "https://letterboxd.com/film/your-mother-your-mother-your-mother/",
-      "poster": "https://image.tmdb.org/t/p/w154/58g3PjU11nBszOWc836lC8t2Mzi.jpg"
-    },
-    {
-      "title": "Give Me Some Sugah",
-      "date": "2026-12-16",
-      "platform": "Netflix",
-      "synopsis": "Based on the incredible true story of Lenore Lindsey, Give Me Some Sugah follows a Chicago bakery owner who is stunned by an incredible discovery that inspires her to reclaim lost time, heal old wounds, and find purpose in life\u2019s unexpected miracles.",
-      "type": "streaming",
-      "letterboxd_rating": 3.1,
-      "letterboxd_url": "https://letterboxd.com/film/give-me-some-sugah/",
-      "poster": "https://image.tmdb.org/t/p/w154/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg"
-    },
-    {
-      "title": "April X",
-      "date": "2026-12-18",
-      "platform": "HBO Max",
-      "synopsis": "When his twin sister April goes missing, Bax (Connor Storrie) searches every corner of their futuristic, post-Soviet cityscape to find her. As Bax gets pulled deep into a violent criminal underworld, he is forced to confront the cost of identity, love, and survival.",
-      "type": "streaming",
-      "letterboxd_rating": 2.22,
-      "letterboxd_url": "https://letterboxd.com/film/april-x/",
-      "poster": "https://image.tmdb.org/t/p/w154/Aqth7r2pr79YPYj6WPGDs23F4Wb.jpg"
-    },
-    {
-      "title": "Black Box",
-      "date": "2026-12-18",
-      "platform": "MGM+",
-      "synopsis": "A routine domestic flight turns into the flight from hell through a series of inexplicable phenomena and raw terror. Surreal encounters blur the boundaries between reality and nightmare. Passengers fight against all the odds in an attempt to survive while combating bizarre technological malfunctions, accelerating supernatural events and alien influences.",
-      "type": "streaming",
-      "letterboxd_rating": 2.18,
-      "letterboxd_url": "https://letterboxd.com/film/black-box-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/x6dsUKxz8O5rD3lzayJgvFpW58s.jpg"
-    },
-    {
-      "title": "Coyote Vs Acme",
-      "date": "2026-12-18",
-      "platform": "Paramount+",
-      "synopsis": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
-      "type": "streaming",
-      "letterboxd_rating": 3.79,
-      "letterboxd_url": "https://letterboxd.com/film/coyote-vs-acme/",
-      "poster": "https://image.tmdb.org/t/p/w154/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg"
-    },
-    {
-      "title": "I Love Boosters",
-      "date": "2026-12-18",
-      "platform": "Hulu",
-      "synopsis": "The Velvet Gang, a crew of professional shoplifters led by aspiring designer Corvette (Keke Palmer), target cutthroat fashion icon Christie Smith (Demi Moore) when she steals one of Corvette\u2019s designs. They plan to boost Smith\u2019s entire inventory but inadvertently spark a movement for retail and factory workers around the world. It\u2019s like community service.",
-      "type": "streaming",
-      "letterboxd_rating": 3.78,
-      "letterboxd_url": "https://letterboxd.com/film/i-love-boosters/",
-      "poster": "https://image.tmdb.org/t/p/w154/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg"
-    },
-    {
-      "title": "Killing Castro",
-      "date": "2026-12-18",
-      "platform": "VOD/Digital",
-      "synopsis": "In 1960, Fidel Castro came to America to speak at the UN shortly after winning the Cuban Revolution. Having been turned away by all of the hotels in Manhattan, he is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA, and the Mafia attempt to eliminate him -by any means necessary.",
-      "type": "streaming",
-      "letterboxd_rating": 2.94,
-      "letterboxd_url": "https://letterboxd.com/film/killing-castro/",
-      "poster": "https://image.tmdb.org/t/p/w154/pxiUYMlevGn56mnfPqfADdvo9ab.jpg"
-    },
-    {
-      "title": "Nimrods",
-      "date": "2026-12-18",
-      "platform": "Peacock",
-      "synopsis": "Three friends journey from Kansas City to Los Angeles, mistakenly believing that their band is opening for Green Day on New Year\u2019s Eve.",
-      "type": "streaming",
-      "letterboxd_rating": 3.43,
-      "letterboxd_url": "https://letterboxd.com/film/nimrods/",
-      "poster": "https://image.tmdb.org/t/p/w154/4h2WtFCLZPXbydbpi248uqOT9yz.jpg"
-    },
-    {
-      "title": "Ray Gunn",
-      "date": "2026-12-18",
-      "platform": "Netflix",
-      "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder, and a multimedia star named Venus Nova.",
-      "type": "streaming",
-      "letterboxd_rating": 3.77,
-      "letterboxd_url": "https://letterboxd.com/film/ray-gunn/",
-      "poster": "https://image.tmdb.org/t/p/w154/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg"
-    },
-    {
-      "title": "The Sun Never Sets",
-      "date": "2026-12-18",
-      "platform": "AMC+",
-      "synopsis": "Wendy (Fanning) finds her life upended when her boyfriend Jack (Johnson)\u2014older, divorced, and with children\u2014asks for space to reassess their relationship. During their separation, Wendy reconnects with her ex, Chuck (Smith), sparking an emotionally charged love triangle that forces all three to confront the realities of love, timing, and personal growth.",
-      "type": "streaming",
-      "letterboxd_rating": 3.28,
-      "letterboxd_url": "https://letterboxd.com/film/the-sun-never-sets-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/hpzzGHyVN4nE0GzqoAu12ko6ER3.jpg"
-    },
-    {
-      "title": "Her Private Hell",
-      "date": "2026-12-21",
-      "platform": "Hulu",
-      "synopsis": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell.",
-      "type": "streaming",
-      "letterboxd_rating": 2.2,
-      "letterboxd_url": "https://letterboxd.com/film/her-private-hell-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/kiFacg75KVjy0AM3S4QmbPas8zL.jpg"
-    },
-    {
-      "title": "Sheep In The Box",
-      "date": "2026-12-21",
-      "platform": "Hulu",
-      "synopsis": "Set in the near future, Otone Komoto works as an architect. She is married to Kensuke Komoto, who runs a construction company. The married couple decide to welcome a humanoid robot into their home as their son.",
-      "type": "streaming",
-      "letterboxd_rating": 2.97,
-      "letterboxd_url": "https://letterboxd.com/film/sheep-in-the-box/",
-      "poster": "https://image.tmdb.org/t/p/w154/sxAwnj01pLfDBTA4WobJtJw7y9q.jpg"
-    },
-    {
-      "title": "The Cat In The Hat",
-      "date": "2026-12-22",
-      "platform": "VOD/Digital",
-      "synopsis": "Doing what he does best, the Cat spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they\u2019ve never seen before. Our hero takes on his toughest assignment yet for the I.I.I.I. (Institute for the Institution of Imagination and Inspiration, LLC) to cheer up Gabby and Sebastian, a pair of siblings struggling to move to a new town. Known for taking things too far, this could be this agent of chaos\u2019 last chance to prove himself\u2026or lose his magical hat!",
-      "type": "streaming",
-      "letterboxd_rating": 2.99,
-      "letterboxd_url": "https://letterboxd.com/film/the-cat-in-the-hat-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg"
-    },
-    {
-      "title": "Club Kid",
-      "date": "2026-12-22",
-      "platform": "VOD/Digital",
-      "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "type": "streaming",
-      "letterboxd_rating": 4.4,
-      "letterboxd_url": "https://letterboxd.com/film/club-kid/",
-      "poster": "https://image.tmdb.org/t/p/w154/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg"
-    },
-    {
-      "title": "Jimmy",
-      "date": "2026-12-22",
-      "platform": "VOD/Digital",
-      "synopsis": "A look into the life of American actor James Stewart, whose inspiring tale of valor, purpose and faith will win over everyone.",
-      "type": "streaming",
-      "letterboxd_rating": 2.73,
-      "letterboxd_url": "https://letterboxd.com/film/jimmy-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg"
-    },
-    {
-      "title": "One Last Shot",
-      "date": "2026-12-22",
-      "platform": "Netflix",
-      "synopsis": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
-      "type": "streaming",
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/one-last-shot-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/wL1RU5mdM3P0wwXLPdVAqwhdJpm.jpg"
-    },
-    {
-      "title": "Onslaught",
-      "date": "2026-12-22",
-      "platform": "HBO Max",
-      "synopsis": "A mother living in a trailer park tries to protect her loved ones from a threat that has escaped from a secret military base, while mercenaries try to contain it.",
-      "type": "streaming",
-      "letterboxd_rating": 2.69,
-      "letterboxd_url": "https://letterboxd.com/film/onslaught-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg"
-    },
-    {
-      "title": "The Adventures Of Cliff Booth",
-      "date": "2026-12-23",
-      "platform": "Netflix",
-      "synopsis": "Eight years after the events of Once Upon a Time in\u2026 Hollywood, Cliff Booth navigates the studio system in his new role as a fixer.",
-      "type": "streaming",
-      "letterboxd_rating": 3.53,
-      "letterboxd_url": "https://letterboxd.com/film/the-adventures-of-cliff-booth/",
-      "poster": "https://image.tmdb.org/t/p/w154/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
-    },
-    {
-      "title": "Heart Of The Beast",
-      "date": "2026-12-24",
-      "platform": "Paramount+",
-      "synopsis": "After a harrowing plane crash, Special Forces officer James Belmont (Brad Pitt) and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements. From acclaimed filmmaker David Ayer, Heart of the Beast is an intense adventure thriller that explores the unbreakable bond between a man and his best friend as they face their greatest battle yet.",
-      "type": "streaming",
-      "letterboxd_rating": 3.28,
-      "letterboxd_url": "https://letterboxd.com/film/heart-of-the-beast-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg"
-    },
-    {
-      "title": "Fatherland",
-      "date": "2026-12-25",
-      "platform": "MUBI",
-      "synopsis": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-      "type": "streaming",
-      "letterboxd_rating": 3.65,
-      "letterboxd_url": "https://letterboxd.com/film/fatherland-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/oNejN1l69nBF8LdQwy5FkAQZT44.jpg"
-    },
-    {
-      "title": "Spa Weekend",
-      "date": "2026-12-25",
-      "platform": "Peacock",
-      "synopsis": "Four lifelong friends realize that somewhere between careers, relationships, families and everyday responsibilities, they have forgotten how to take care of themselves and each other. Burned out and overdue for a break, the women escape to a luxury spa retreat for what turns out to be an unforgettable weekend dedicated to fun, laughter, and a lot of really bad decisions.",
-      "type": "streaming",
-      "letterboxd_rating": 2.31,
-      "letterboxd_url": "https://letterboxd.com/film/spa-weekend-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/uhx4YjT9YbSxrKVE7GWJdjI412J.jpg"
-    },
-    {
-      "title": "Split Rock",
-      "date": "2026-12-25",
-      "platform": "Shudder",
-      "synopsis": "A team of geologists uncover a strange anomaly buried deep in the remote badlands and fall prey to a sinister force of destruction.",
-      "type": "streaming",
-      "letterboxd_rating": 2.59,
-      "letterboxd_url": "https://letterboxd.com/film/split-rock/",
-      "poster": "https://image.tmdb.org/t/p/w154/4U0lQycHLq6jQskj0aZngV57wiY.jpg"
-    },
-    {
-      "title": "Archangel",
-      "date": "2026-12-26",
-      "platform": "VOD/Digital",
-      "synopsis": "Reclusive government asset Henry Fitzgerald is living off the grid in Wyoming, designing new systems for a weapons research agency. When a multi trillion dollar investment management firm begins employing corrupt police and foreign mercenaries to force farmers off their ranches, the Green Beret veteran is forced to take action to assist his neighbors.",
-      "type": "streaming",
-      "letterboxd_rating": 2.53,
-      "letterboxd_url": "https://letterboxd.com/film/archangel-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg"
-    },
-    {
-      "title": "The Rivals Of Amziah King",
-      "date": "2026-12-27",
-      "platform": "Hulu",
-      "synopsis": "In rural Oklahoma, Kateri loses her mother and flees foster care. She reunites with past foster parent Amziah King, who mentors her, revealing hidden skills. Facing devastating situations, Kateri relies on newfound strength to seek justice.",
-      "type": "streaming",
-      "letterboxd_rating": 3.4,
-      "letterboxd_url": "https://letterboxd.com/film/the-rivals-of-amziah-king/",
-      "poster": "https://image.tmdb.org/t/p/w154/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg"
-    },
-    {
-      "title": "Digger",
-      "date": "2026-12-29",
-      "platform": "VOD/Digital",
-      "synopsis": "The most powerful man in the world embarks on a frantic mission to prove he is humanity\u2019s saviour before the disaster he\u2019s unleashed destroys everything.",
-      "type": "streaming",
-      "letterboxd_rating": 3.91,
-      "letterboxd_url": "https://letterboxd.com/film/digger-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg"
-    },
-    {
-      "title": "Ebenezer",
-      "date": "2026-12-29",
-      "platform": "VOD/Digital",
-      "synopsis": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "type": "streaming",
-      "letterboxd_rating": 3.18,
-      "letterboxd_url": "https://letterboxd.com/film/ebenezer-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg"
-    },
-    {
-      "title": "Focker In Law",
-      "date": "2026-12-29",
-      "platform": "VOD/Digital",
-      "synopsis": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-      "type": "streaming",
-      "letterboxd_rating": 3.01,
-      "letterboxd_url": "https://letterboxd.com/film/focker-in-law/",
-      "poster": "https://image.tmdb.org/t/p/w154/3WtMvpa21veH78hTvXATpuyA2N.jpg"
-    },
-    {
-      "title": "Spider Man Brand New Day",
-      "date": "2026-12-29",
-      "platform": "Netflix",
-      "synopsis": "Four years have passed since the events of No Way Home, and Peter is now an adult living entirely alone, having voluntarily erased himself from the lives and memories of those he loves. Crime-fighting in a New York that no longer knows his name, he\u2019s devoted himself entirely to protecting his city \u2014 a full-time Spider-Man \u2014 but as the demands on him intensify, the pressure sparks a surprising physical evolution that threatens his existence, even as a strange new pattern of crimes gives rise to one of the most powerful threats he has ever faced.",
-      "type": "streaming",
-      "letterboxd_rating": 4.01,
-      "letterboxd_url": "https://letterboxd.com/film/spider-man-brand-new-day/",
-      "poster": "https://image.tmdb.org/t/p/w154/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
-    },
-    {
-      "title": "The Weight",
-      "date": "2026-12-30",
-      "platform": "Paramount+",
-      "synopsis": "In 1933 Oregon, Samuel Murphy is torn from his daughter and sent to a brutal work camp. Warden Clancy tempts him with early release if he smuggles gold through deadly wilderness, but betrayal festers within the crew, and Murphy questions how far he\u2019ll go to see his child again.",
-      "type": "streaming",
-      "letterboxd_rating": 3.44,
-      "letterboxd_url": "https://letterboxd.com/film/the-weight-2026/",
-      "poster": "https://image.tmdb.org/t/p/w154/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg"
-    },
-    {
-      "title": "Fall 2 Deadpoint",
-      "date": "2026-12-31",
-      "platform": "Starz",
-      "synopsis": "Overwhelmed by her sister Hunter\u2019s death, Jax connects with Luce, Hunter\u2019s fearless friend. To heal, they attempt the infamous plank walk of Mount Kwan in Thailand. After a sudden rockslide leaves them stranded on a fragile plank 3000 feet in the air, Jax must confront her deepest fears and fight for survival to find closure.",
-      "type": "streaming",
-      "letterboxd_rating": 2.08,
-      "letterboxd_url": "https://letterboxd.com/film/fall-2-deadpoint/",
-      "poster": "https://image.tmdb.org/t/p/w154/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg"
-    },
     {
       "title": "Buddy",
       "date": "2027-01-01",
@@ -802,6 +82,16 @@
       "poster": null
     },
     {
+      "title": "Kill Switch",
+      "date": "2027-01-05",
+      "platform": "VOD/Digital",
+      "synopsis": "Waking in a high-tech facility with no memory and a neural chip in his neck, developer Leon discovers he can control electronics with his mind. On the run from cybernetic hunters and caught between corrupt allies, he uncovers a conspiracy: the chip was implanted to save his terminally ill daughter. Pursued by mercenaries and a traitorous executive, Leon must navigate deadly betrayals and make the ultimate sacrifice to protect his child.",
+      "type": "streaming",
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/kill-switch-2027/",
+      "poster": "https://image.tmdb.org/t/p/w154/snQbORKsVpxRv4QbWQFqCMgXEs7.jpg"
+    },
+    {
       "title": "Violent Night 2",
       "date": "2027-01-05",
       "platform": "VOD/Digital",
@@ -810,6 +100,16 @@
       "letterboxd_rating": 2.68,
       "letterboxd_url": "https://letterboxd.com/film/violent-night-2/",
       "poster": "https://image.tmdb.org/t/p/w154/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
+    },
+    {
+      "title": "The Wedding",
+      "date": "2027-01-05",
+      "platform": "VOD/Digital",
+      "synopsis": "In the style of a full-blooded anti-rom-com, interweaving humor, warmth and tension, \u201cThe Wedding\u201d follows the story of Croatian and Serbian family whose relationship is constantly dancing between a warm family story and an international incident.",
+      "type": "streaming",
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/the-wedding/",
+      "poster": "https://image.tmdb.org/t/p/w154/y12KjsokCUFc211lbwo0yx96Q62.jpg"
     },
     {
       "title": "Wild Horse Nine",
@@ -897,7 +197,7 @@
       "platform": "MGM+",
       "synopsis": "As a group of audacious bank robbers document their heists on social media, amassing thousands of followers and leaving a trail of clues, a seasoned FBI agent and a young software engineer dive deep into the digital world to track them down before their next viral hit becomes their biggest heist yet.",
       "type": "streaming",
-      "letterboxd_rating": 3.02,
+      "letterboxd_rating": 3.03,
       "letterboxd_url": "https://letterboxd.com/film/how-to-rob-a-bank/",
       "poster": "https://image.tmdb.org/t/p/w154/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg"
     },
@@ -942,6 +242,16 @@
       "poster": "https://image.tmdb.org/t/p/w154/qIFVyNGvIvzWePQcUBZI4386wxy.jpg"
     },
     {
+      "title": "Blood Covenant",
+      "date": "2027-01-19",
+      "platform": "VOD/Digital",
+      "synopsis": "A horror writer drowning in debt performs an occult ritual to summon a demon that promises him brilliant stories. The pact works, but every tale demands a pound of flesh. As his fame explodes, his health deteriorates, turning creation into physical agony. Trapped between ambition and self-destruction, he must decide how much of his body and soul he is willing to carve away before the ultimate price is claimed and his horrific legacy is complete.",
+      "type": "streaming",
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/blood-covenant/",
+      "poster": "https://image.tmdb.org/t/p/w154/1lskMEArKsp7pzQck90q6ttXAbn.jpg"
+    },
+    {
       "title": "The Fox",
       "date": "2027-01-19",
       "platform": "VOD/Digital",
@@ -957,7 +267,7 @@
       "platform": "MGM+",
       "synopsis": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role. The movie becomes the biggest box office hit of 1976, notching ten Oscar nominations and winning Best Picture. The true story of the making of the iconic movie Rocky.",
       "type": "streaming",
-      "letterboxd_rating": 3.84,
+      "letterboxd_rating": 3.85,
       "letterboxd_url": "https://letterboxd.com/film/i-play-rocky/",
       "poster": "https://image.tmdb.org/t/p/w154/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg"
     },
@@ -977,7 +287,7 @@
       "platform": "Hulu",
       "synopsis": "A mysterious discovery is made on the outskirts of the remote harbor town of Hope Harbor near the heavily fortified Demilitarized Zone (DMZ). What begins as a local emergency soon spirals into a deeper, more terrifying mystery\u2014forcing police officer Bum-seok and the town\u2019s residents to confront the unknown.",
       "type": "streaming",
-      "letterboxd_rating": 3.9,
+      "letterboxd_rating": 3.89,
       "letterboxd_url": "https://letterboxd.com/film/hope/",
       "poster": "https://image.tmdb.org/t/p/w154/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg"
     },
@@ -1010,6 +320,16 @@
       "letterboxd_rating": 3.41,
       "letterboxd_url": "https://letterboxd.com/film/union-county/",
       "poster": null
+    },
+    {
+      "title": "Imposters",
+      "date": "2027-01-26",
+      "platform": "VOD/Digital",
+      "synopsis": "After their baby mysteriously disappears, Marie and Paul\u2019s lives become a living nightmare. But when Marie discovers a mysterious cave in the woods, she returns home with a baby that Paul suspects may not be their son.",
+      "type": "streaming",
+      "letterboxd_rating": 3.33,
+      "letterboxd_url": "https://letterboxd.com/film/imposters/",
+      "poster": "https://image.tmdb.org/t/p/w154/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg"
     },
     {
       "title": "Fjord",
@@ -1060,6 +380,66 @@
       "letterboxd_rating": null,
       "letterboxd_url": "https://letterboxd.com/film/primetime/",
       "poster": "https://image.tmdb.org/t/p/w154/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg"
+    },
+    {
+      "title": "Nuisance Bear",
+      "date": "2027-02-05",
+      "platform": "MUBI",
+      "synopsis": "A polar bear is forced to navigate a human world of tourists, wildlife officers, and hunters as its ancient migration collides with modern life. When a sacred predator is branded a nuisance, it becomes unclear who truly belongs in this shared landscape.",
+      "type": "streaming",
+      "letterboxd_rating": 3.48,
+      "letterboxd_url": "https://letterboxd.com/film/nuisance-bear/",
+      "poster": null
+    },
+    {
+      "title": "Play Dead",
+      "date": "2027-02-05",
+      "platform": "Netflix",
+      "synopsis": "After a deadly ambush wipes out his unit in the final days of World War II, a shell-shocked soldier must survive the night by pretending to be dead while surrounded by an enemy battalion of Nazi soldiers.",
+      "type": "streaming",
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/play-dead-2027/",
+      "poster": null
+    },
+    {
+      "title": "Red White Royal Wedding",
+      "date": "2027-02-10",
+      "platform": "Prime Video",
+      "synopsis": "In the highly anticipated follow-up to Red, White & Royal Blue, Prince Henry (Nicholas Galitzine) and Alex Claremont-Diaz (Taylor Zakhar Perez) return in Red, White & Royal Wedding\u2014and happily ever after proves more complicated than they imagined. As the couple settles into their life together in New York City, Henry\u2019s royal responsibilities and Alex\u2019s political ambitions threaten to pull them in opposite directions. Meanwhile, preparations for a lavish royal wedding for Princess Beatrice provide an exuberant backdrop as Henry and Alex navigate the delicate balance between private happiness and public duty.",
+      "type": "streaming",
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/red-white-royal-wedding/",
+      "poster": "https://image.tmdb.org/t/p/w154/jRLb4pFoafQOdtdTehBB5hu5g69.jpg"
+    },
+    {
+      "title": "Fight For 84",
+      "date": "2027-02-19",
+      "platform": "Netflix",
+      "synopsis": "After the US Olympic Boxing Team is tragically killed in a plane crash in 1980, a new coach is brought in to rebuild the team from scratch. He leads them to victory at the \u201984 Olympics, where they win the most medals in Olympic boxing history.",
+      "type": "streaming",
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/fight-for-84/",
+      "poster": "https://image.tmdb.org/t/p/w154/vvx0yobCpuaKUTPsJjgPcfIvWMn.jpg"
+    },
+    {
+      "title": "Blame It On Rome",
+      "date": "2027-02-26",
+      "platform": "Prime Video",
+      "synopsis": "Billie (Gabrielle Union), an ambitious New York art executive, travels to Rome to purchase a valuable painting. When her fianc\u00e9 confesses he\u2019s in love with another woman, a distraught Billie loses control, botches the deal, and ends up losing her job. Instead of returning home, she decides to stay in Rome \u2013 determined, for once, to simply enjoy life. Between aperitivos, reckless adventures, and a string of dates, Billie learns to live in the moment\u2026 until she discovers she\u2019s pregnant. Not knowing who the father is, she hires private investigator Tommaso (Michele Morrone) to help her solve the paternity mystery. As they navigate Rome together, their initial friction gives way to an unexpected attraction which turns into an emotional journey that forces both Billie and Tommaso to face their fears \u2013 and open up to the possibility of new love.",
+      "type": "streaming",
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/blame-it-on-rome/",
+      "poster": "https://image.tmdb.org/t/p/w154/gSPWDLUCNQQdX022EVqia6dvnGb.jpg"
+    },
+    {
+      "title": "Bola",
+      "date": "2027-02-26",
+      "platform": "Apple TV",
+      "synopsis": "A couple reconnect with an old school acquaintance \u2013 apparently randomly \u2013 and offer to take him in.",
+      "type": "streaming",
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/bola-2027/",
+      "poster": "https://image.tmdb.org/t/p/w154/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg"
     }
   ],
   "theatrical": [
@@ -1097,224 +477,26 @@
       "letterboxd_url": "https://letterboxd.com/film/the-liberation-2026/"
     },
     {
-      "title": "Josephine",
-      "date": "2026-11-20",
-      "platform": "Wide Release",
-      "synopsis": "After an eight-year-old girl witnesses a brutal assault, her trauma manifests in violent behaviour, straining her parents' relationship as they struggle to seek justice and restore a sense of safety.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
-      "tmdb_id": 1299329,
-      "letterboxd_rating": 4.09,
-      "letterboxd_url": "https://letterboxd.com/film/josephine-2026/"
-    },
-    {
-      "title": "Cameron Winter at Carnegie Hall",
-      "date": "2026-11-20",
+      "title": "Everytime",
+      "date": "2026-11-06",
       "platform": "Limited",
-      "synopsis": "A concert film documenting Cameron Winter's sold-out performance at Carnegie Hall.",
+      "synopsis": "A tragedy brings a mother, daughter, and teenage boy together. Struggling with blame and forgiveness, the unlikely trio take a trip to Tenerife for a family holiday that never happened. Under the glow of the sun, past and present quietly start to overlap.",
       "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/2M76qcM9nL31pnQemARtd3P9tCH.jpg",
-      "tmdb_id": 1597242,
-      "letterboxd_rating": 4.36,
-      "letterboxd_url": "https://letterboxd.com/film/cameron-winter-at-carnegie-hall/"
-    },
-    {
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "date": "2026-11-25",
-      "platform": "Wide Release",
-      "synopsis": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "tmdb_id": 1457866,
-      "letterboxd_rating": 3.53,
-      "letterboxd_url": "https://letterboxd.com/film/the-further-mis-adventures-of-cliff-booth/"
+      "poster": "https://image.tmdb.org/t/p/w154/pK9GKlofqqWvBxO42aqJ8X34Pzg.jpg",
+      "tmdb_id": 1655419,
+      "letterboxd_rating": 3.86,
+      "letterboxd_url": "https://letterboxd.com/film/everytime/"
     },
     {
       "title": "Tangles",
       "date": "2026-11-27",
       "platform": "Wide Release",
-      "synopsis": "A young San Francisco artist is forced to return to the conservative small town where her dysfunctional family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+      "synopsis": "When Alzheimer's disease begins to strip away her mother's vibrant personality, a headstrong young woman is forced to return to her oddball family in the conservative small town she recently fled in order to care for her. She quickly realizes she must accept the cruel and warped reality of the disease, and the imperfect beauty of her family, in order to become the daughter they need.",
       "type": "theatrical",
       "poster": "https://image.tmdb.org/t/p/w154/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
       "tmdb_id": 1316999,
       "letterboxd_rating": 4.18,
       "letterboxd_url": "https://letterboxd.com/film/tangles/"
-    },
-    {
-      "title": "GROTESQQQUE",
-      "date": "2026-12-03",
-      "platform": "Wide Release",
-      "synopsis": "An alien and a civil servant search for friends, girls clash in a wild battle royal and a vampire roams a dead world in this three-part anime anthology.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
-      "tmdb_id": 1313587,
-      "letterboxd_rating": 3.74,
-      "letterboxd_url": "https://letterboxd.com/film/grotesqqque/"
-    },
-    {
-      "title": "Ray Gunn",
-      "date": "2026-12-04",
-      "platform": "Wide Release",
-      "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "tmdb_id": 940009,
-      "letterboxd_rating": 3.77,
-      "letterboxd_url": "https://letterboxd.com/film/ray-gunn/"
-    },
-    {
-      "title": "Vrushakarma",
-      "date": "2026-12-04",
-      "platform": "Wide Release",
-      "synopsis": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
-      "tmdb_id": 1395627,
-      "letterboxd_rating": 2.61,
-      "letterboxd_url": "https://letterboxd.com/film/vrushakarma/"
-    },
-    {
-      "title": "Violent Night 2",
-      "date": "2026-12-04",
-      "platform": "Wide Release",
-      "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he\u2019ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
-      "tmdb_id": 1078446,
-      "letterboxd_rating": 2.68,
-      "letterboxd_url": "https://letterboxd.com/film/violent-night-2/"
-    },
-    {
-      "title": "Behemoth!",
-      "date": "2026-12-04",
-      "platform": "Wide Release",
-      "synopsis": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "tmdb_id": 1452168,
-      "letterboxd_rating": 3.46,
-      "letterboxd_url": "https://letterboxd.com/film/behemoth-2026/"
-    },
-    {
-      "title": "The Gallerist",
-      "date": "2026-12-04",
-      "platform": "Wide Release",
-      "synopsis": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "tmdb_id": 1379537,
-      "letterboxd_rating": 2.86,
-      "letterboxd_url": "https://letterboxd.com/film/the-gallerist-2026/"
-    },
-    {
-      "title": "De Gaulle: Libert\u00e9",
-      "date": "2026-12-04",
-      "platform": "Wide Release",
-      "synopsis": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/297x0HIqSCp19pN9wlduK9PONRv.jpg",
-      "tmdb_id": 1165369,
-      "letterboxd_rating": null,
-      "letterboxd_url": null
-    },
-    {
-      "title": "November 1963",
-      "date": "2026-12-04",
-      "platform": "Wide Release",
-      "synopsis": "Through the eyes of mob boss Sam Giancana's brother, Pepe, an alleged conspiracy unfolds linking the Kennedy family's ties to organized crime with the assassination of President John F. Kennedy.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
-      "tmdb_id": 1287520,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/november-1963-2026/"
-    },
-    {
-      "title": "Doomsday Avengers",
-      "date": "2026-12-04",
-      "platform": "Wide Release",
-      "synopsis": "As an angry and vengeful Zeus threatens to destroy Earth, gods and goddesses from different pantheons are forced to put their differences aside, banning together to save the one place they all call home from the mightiest god in history.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/2ucAjMiy2EKeYot1Oe9JT0t7cvJ.jpg",
-      "tmdb_id": 1884240,
-      "letterboxd_rating": 3.05,
-      "letterboxd_url": "https://letterboxd.com/film/doomsday-avengers/"
-    },
-    {
-      "title": "Eetha",
-      "date": "2026-12-04",
-      "platform": "Wide Release",
-      "synopsis": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
-      "tmdb_id": 1489396,
-      "letterboxd_rating": 3.33,
-      "letterboxd_url": "https://letterboxd.com/film/eetha/"
-    },
-    {
-      "title": "Eternal Return",
-      "date": "2026-12-04",
-      "platform": "Wide Release",
-      "synopsis": "Cass is resigned to a life without love until she meets Virgil, a mapmaker who charts courses to imaginary places. Their fantastical adventure through London compels Cass to choose between the past she left behind and a future she never saw coming.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/yrsfJekfTqxUP9ibxh87BrmaTVg.jpg",
-      "tmdb_id": 1125822,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/eternal-return-2026/"
-    },
-    {
-      "title": "Flavia",
-      "date": "2026-12-04",
-      "platform": "Limited",
-      "synopsis": "The adventures of 11-year-old Flavia de Luce, who is both an amateur detective and a master poisoner. When she discovers a dead body in her family\u2019s decaying British manor house and her father is accused of the murder, Flavia launches her own investigation to uncover family secrets and bring the true murderer to justice.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/xwm7TGTmQcM2PkVvMxTjpYYk600.jpg",
-      "tmdb_id": 1129104,
-      "letterboxd_rating": 2.9,
-      "letterboxd_url": "https://letterboxd.com/film/flavia-2026/"
-    },
-    {
-      "title": "Train",
-      "date": "2026-12-04",
-      "platform": "Limited",
-      "synopsis": "A grieving man is pulled into a deadly murder investigation aboard a speeding express train.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
-      "tmdb_id": 1213227,
-      "letterboxd_rating": 3.18,
-      "letterboxd_url": "https://letterboxd.com/film/train-2026/"
-    },
-    {
-      "title": "Alias Rukmini",
-      "date": "2026-12-04",
-      "platform": "Limited",
-      "synopsis": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg",
-      "tmdb_id": 1713050,
-      "letterboxd_rating": 3.15,
-      "letterboxd_url": "https://letterboxd.com/film/alias-rukmini/"
-    },
-    {
-      "title": "Above the Below",
-      "date": "2026-12-04",
-      "platform": "Limited",
-      "synopsis": "Three astronauts survive a violently destructive re-entry, only to discover their landing capsule is sinking into the uncharted depths of the ocean. Completely cut off from the world, they must battle both the sea and their isolation to survive.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/f9muAWuy6QOX6aLtX4la2alQr6n.jpg",
-      "tmdb_id": 1198746,
-      "letterboxd_rating": 2.08,
-      "letterboxd_url": "https://letterboxd.com/film/above-the-below/"
-    },
-    {
-      "title": "The Fox",
-      "date": "2026-12-04",
-      "platform": "Limited",
-      "synopsis": "An affable foxhunter encounters a talking Fox who offers him an opportunity to transform his fianc\u00e9e into the perfect woman.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/unIaSB9LZ0r3iZ2jBAQ2Qi5mFIp.jpg",
-      "tmdb_id": 1045968,
-      "letterboxd_rating": 3.28,
-      "letterboxd_url": "https://letterboxd.com/film/the-fox/"
     },
     {
       "title": "A Long Winter",
@@ -1328,72 +510,6 @@
       "letterboxd_url": "https://letterboxd.com/film/a-long-winter-2026/"
     },
     {
-      "title": "Resistance",
-      "date": "2026-12-09",
-      "platform": "Limited",
-      "synopsis": "Twenty years after the Combine conquered Earth, a rebel radioman must outwit the enemy's deadly infiltration to save the last remnants of the Resistance.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/cjzuPYjon3WVQQuowayCoQOorcO.jpg",
-      "tmdb_id": 1862109,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/resistance-2026/"
-    },
-    {
-      "title": "NBC100: The Live Celebration",
-      "date": "2026-12-10",
-      "platform": "Limited",
-      "synopsis": "Spanning generations of entertainment, news and sports, it brings together the stars and casts that have helped make NBC a part of American culture for the past century.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg",
-      "tmdb_id": 1829507,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/nbc100-the-live-celebration/"
-    },
-    {
-      "title": "The Debut",
-      "date": "2026-12-11",
-      "platform": "Wide Release",
-      "synopsis": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role\u2014even if it means waging war against the show's domineering director.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-      "tmdb_id": 1391239,
-      "letterboxd_rating": 4.07,
-      "letterboxd_url": "https://letterboxd.com/film/the-debut-2026/"
-    },
-    {
-      "title": "INK",
-      "date": "2026-12-11",
-      "platform": "Wide Release",
-      "synopsis": "In 1969, after buying a struggling British tabloid, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-      "tmdb_id": 1532610,
-      "letterboxd_rating": 3.35,
-      "letterboxd_url": "https://letterboxd.com/film/ink-2026/"
-    },
-    {
-      "title": "Zero A.D.: The Birth of Christ",
-      "date": "2026-12-11",
-      "platform": "Wide Release",
-      "synopsis": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-      "tmdb_id": 1408207,
-      "letterboxd_rating": 2.62,
-      "letterboxd_url": "https://letterboxd.com/film/zero-ad-the-birth-of-christ/"
-    },
-    {
-      "title": "Killing Castro",
-      "date": "2026-12-11",
-      "platform": "Wide Release",
-      "synopsis": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-      "tmdb_id": 1213643,
-      "letterboxd_rating": 2.94,
-      "letterboxd_url": "https://letterboxd.com/film/killing-castro/"
-    },
-    {
       "title": "Bunker",
       "date": "2026-12-11",
       "platform": "Wide Release",
@@ -1403,116 +519,6 @@
       "tmdb_id": 1473784,
       "letterboxd_rating": null,
       "letterboxd_url": "https://letterboxd.com/film/bunker-2026/"
-    },
-    {
-      "title": "Rose",
-      "date": "2026-12-11",
-      "platform": "Wide Release",
-      "synopsis": "In the early 17th century, a soldier arrives at an isolated Protestant village in Germany claiming to be the heir to an abandoned farmstead. Even though he proves to be a good man, the villagers' suspicions about his identity grow and they force a reckoning.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/4k3ph6BoeZr7IMiQx8ioEV8d9cJ.jpg",
-      "tmdb_id": 1176962,
-      "letterboxd_rating": 3.86,
-      "letterboxd_url": "https://letterboxd.com/film/rose-2026/"
-    },
-    {
-      "title": "As Good as Dead 2",
-      "date": "2026-12-11",
-      "platform": "Limited",
-      "synopsis": "After his Mexico assassins fail to eliminate DEA Agent Bryant Powell, Sonny Kilbane is put on the hit list by his deep state former partners. Bryant must now break his former enemy out of prison and get him to safety, so he can testify, with assassins hot on their tails both north and south of the border.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/9g98dlL0Bt9MVSM2SohZcTajxQF.jpg",
-      "tmdb_id": 1824565,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/as-good-as-dead-2/"
-    },
-    {
-      "title": "Tender Loving Care",
-      "date": "2026-12-11",
-      "platform": "Limited",
-      "synopsis": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/4QEeGzS06NwbzvqUWVdyKjsQCrK.jpg",
-      "tmdb_id": 1370191,
-      "letterboxd_rating": 3.87,
-      "letterboxd_url": "https://letterboxd.com/film/tender-loving-care-2026/"
-    },
-    {
-      "title": "Sindure Jatra",
-      "date": "2026-12-11",
-      "platform": "Limited",
-      "synopsis": "A gambler risks his marriage by staking his wife in a high-stakes game, only to lose her and face a painful struggle for redemption as he confronts his addiction, pride, and the consequences of his actions.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/uUfC1zguhyCkMoktUsmzys3WnuS.jpg",
-      "tmdb_id": 1820399,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/sindure-jatra/"
-    },
-    {
-      "title": "George Michael: The Faith Tour",
-      "date": "2026-12-11",
-      "platform": "Limited",
-      "synopsis": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30\u201331 May 1988), features the 24-year-old pop star at the height of his powers.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
-      "tmdb_id": 1649403,
-      "letterboxd_rating": 4.22,
-      "letterboxd_url": "https://letterboxd.com/film/george-michael-the-faith-tour/"
-    },
-    {
-      "title": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.",
-      "date": "2026-12-13",
-      "platform": "Limited",
-      "synopsis": "RAYE brings her acclaimed album THIS MUSIC MAY CONTAIN HOPE. to the big screen in a breathtaking orchestral experience filmed at London\u2019s Royal Albert Hall. Joined by 117 musicians, she reimagines the album in a powerful four-act journey through love, loss, faith, joy and the complexities of being human. Blending cinematic grandeur with intimate, heartfelt moments, this extraordinary performance celebrates family, resilience and the healing power of music.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/xZKUX4BW6p7xtgME8oVEPe4YDn8.jpg",
-      "tmdb_id": 1832527,
-      "letterboxd_rating": 4.52,
-      "letterboxd_url": "https://letterboxd.com/film/raye-this-symphony-may-contain-hope/"
-    },
-    {
-      "title": "Sidekick",
-      "date": "2026-12-14",
-      "platform": "Limited",
-      "synopsis": "Watch the adventures of Captain Chrome, and his loyal sidekick, Jimmy!  I\u0338\u0357\u0320\u0316\u031c\u0339i\u0337\u0351\u0317\u0333t\u0334\u034b\u0311\u0345\u031d\u0330'\u0336\u0346\u034a\u0340\u0308\u0352\u035c\u0349\u031f\u0330\u0332s\u0336\u030a\u0316\u033b\u0319\u035c\u0322 \u0336\u0308\u0311\u0360\u0356l\u0334\u0304\u0341\u033f\u0360\u032b\u0359\u0317\u0353o\u0338\u0352\u031b\u0360\u0314\u030a\u0356\u033b\u0326\u032cn\u0335\u030b\u0342\u035d\u0360\u0359\u0347e\u0334\u030a\u030d\u0352\u0341\u0328\u0324\u0339l\u0337\u030c\u0317\u0339\u032cy\u0337\u031b\u035d\u030b\u0314\u0355 \u0334\u030b\u030b\u0328t\u0334\u034b\u0305\u0326\u032co\u0337\u034a\u0314\u035d\u030a\u0328\u0333\u034d\u033b\u032d \u0334\u030d\u0330\u034e\u0347\u0320b\u0336\u030d\u0313\u034b\u033f\u031f\u035c\u0347e\u0338\u030c\u0346\u0355\u031f\u033c \u0334\u0341\u0309\u035b\u035d\u031f\u032cf\u0336\u035d\u033f\u0357\u031d\u0322\u0324\u0331\u0333r\u0337\u0351\u035d\u0309\u030d\u033d\u032b\u0330e\u0336\u035b\u0313\u0352\u030b\u0304\u0325\u0353e\u0338\u0311\u031a\u030c\u034c\u033f\u033b\u0316\u035a \u0334\u0302\u035b\u0306\u0357\u0359\u0354\u0359i\u0337\u030a\u0305\u0342\u031e\u0319\u0316n\u0335\u034c\u0339\u035a \u0334\u0307\u033d\u0300\u0328\u0328\u0319t\u0337\u031a\u035d\u034a\u0353\u032f\u0353\u033bh\u0334\u0343\u0350\u033f\u0302\u0318\u0316e\u0338\u0306\u0300\u034c\u0300\u033e\u034d\u031e\u0330\u0333\u0322 \u0336\u0351\u0326\u0320s\u0338\u030e\u0350\u032c\u0356k\u0336\u0306\u0360\u031a\u0307\u0307\u032e\u0345\u0316\u0328y\u0336\u0307\u0324\u0331 \u0335\u0312\u034e\u0349\u0345\u0318\u0349w\u0338\u0358\u0313\u0356\u0353\u0325\u0326i\u0335\u0341\u030f\u031a\u0313\u0331t\u0338\u0360\u0303\u0309\u0343\u0348\u031c\u031e\u034d\u0318h\u0335\u030d\u0310\u034a\u035a \u0335\u0346\u035d\u0305\u0308\u035c\u031dn\u0338\u033f\u0309\u0317\u0356\u0321\u0348\u0331o\u0334\u0308\u0358\u0313\u0358\u031d\u0323\u032a\u0356 \u0336\u0300\u035d\u030a\u0358\u0316o\u0338\u0303\u0312\u0358\u0344\u030e\u032at\u0335\u030d\u035d\u0350\u0319\u032b\u0348h\u0337\u031b\u0302\u033d\u0323e\u0336\u0300\u0309\u032d\u032c\u0329\u0330\u033cr\u0336\u0302\u032d \u0336\u034a\u0315\u0303\u030f\u0329\u031fb\u0337\u0344\u0322\u0318i\u0334\u0310\u034b\u0331\u033br\u0336\u035b\u0344\u031a\u0346\u0359\u034dd\u0337\u0352\u034e\u0333\u0345\u033bs\u0335\u0350\u030f\u0305\u031b\u0346\u0331\u032b\u032d\u035c\u0316 \u0334\u031b\u031e\u0355\u0322\u0322\u0323t\u0337\u030d\u0350\u0328\u0354\u0354\u0321\u032do\u0334\u0303\u0351\u034a\u032a \u0335\u035b\u031b\u035d\u0314\u031a\u032e\u0354s\u0336\u033f\u0353\u032e\u0353\u033ch\u0335\u030d\u031e\u0324\u0353\u0349\u032aa\u0336\u035b\u0307\u0305\u0341\u032c\u032f\u0355r\u0335\u0340\u0309\u034a\u0329\u0316\u035c\u0320e\u0337\u030d\u0308\u0320\u035c\u0359\u031f \u0338\u0344\u0344\u031a\u033e\u0352\u031d\u0321\u0347\u0317\u0355i\u0336\u034c\u0327\u0354\u0333\u0326t\u0335\u0307\u0321\u032e\u031c\u0321 \u0336\u0310\u030e\u035d\u0302\u033b\u0331\u0317w\u0334\u0315\u035d\u0343\u031b\u0349\u035c\u0329i\u0338\u033d\u0312\u032dt\u0338\u0346\u035d\u0344\u034c\u0313\u0348\u0339\u0333\u0327\u0332h\u0334\u030d\u030f\u0355\u032f\u035c",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/3hOwp3MY8z9omCpGDiPyeE8h94e.jpg",
-      "tmdb_id": 1882927,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/sidekick-2026/"
-    },
-    {
-      "title": "Bad Medicine",
-      "date": "2026-12-16",
-      "platform": "Limited",
-      "synopsis": "Bad Medicine follows the trail of hard evidence while laying out a step-by-step expos\u00e9 of the tricks and tactics used to capture and control entire populations. Without understanding these methods we will remain vulnerable to future psychological operations.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/ubyaLDaTv5jt9SAmUFfBA7xJXgh.jpg",
-      "tmdb_id": 1826761,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/bad-medicine-2026/"
-    },
-    {
-      "title": "La Gradiva",
-      "date": "2026-12-18",
-      "platform": "Wide Release",
-      "synopsis": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
-      "tmdb_id": 1154730,
-      "letterboxd_rating": 4.1,
-      "letterboxd_url": "https://letterboxd.com/film/la-gradiva/"
-    },
-    {
-      "title": "The Watcher",
-      "date": "2026-12-18",
-      "platform": "Wide Release",
-      "synopsis": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him\u2014turning the lens back on Miles. As her gaze closes in, his world fractures\u2014his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/tgSweRSqm6TP9cLgiacT8UHtiOz.jpg",
-      "tmdb_id": 1692422,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/the-watcher-2026/"
     },
     {
       "title": "Clarissa",
@@ -1526,125 +532,15 @@
       "letterboxd_url": "https://letterboxd.com/film/clarissa-2026/"
     },
     {
-      "title": "Pendulum",
-      "date": "2026-12-21",
-      "platform": "Limited",
-      "synopsis": "After a shared tragedy, married couple Patrick and Abigail travel to a secluded new-age retreat in New Mexico for healing. As Abigail leans deeper into the teachings of enigmatic group leader Ella-Rose, Patrick's paranoia mounts over whether they're dealing with a cult\u2014or his own unraveling grip on reality.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
-      "tmdb_id": 1380163,
-      "letterboxd_rating": 2.34,
-      "letterboxd_url": "https://letterboxd.com/film/pendulum-2026/"
-    },
-    {
-      "title": "King",
-      "date": "2026-12-23",
-      "platform": "Wide Release",
-      "synopsis": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "tmdb_id": 1145110,
-      "letterboxd_rating": 2.3,
-      "letterboxd_url": "https://letterboxd.com/film/king-2026/"
-    },
-    {
-      "title": "The Angry Birds Movie 3",
-      "date": "2026-12-23",
-      "platform": "Wide Release",
-      "synopsis": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "tmdb_id": 1300926,
-      "letterboxd_rating": 2.46,
-      "letterboxd_url": "https://letterboxd.com/film/the-angry-birds-movie-3/"
-    },
-    {
-      "title": "Dada",
-      "date": "2026-12-24",
-      "platform": "Limited",
-      "synopsis": "A stylish and uncompromising underworld don aggressively conquers the lawless Mumbai streets, weaponizing his fierce trademark justice to systematically dismantle a lethal corporate criminal syndicate.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/uE3exzMcZxMW4ExaeQH4sdUCLnO.jpg",
-      "tmdb_id": 1494621,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/dada-2026/"
-    },
-    {
-      "title": "Jumanji: Open World",
-      "date": "2026-12-25",
-      "platform": "Wide Release",
-      "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "tmdb_id": 1260649,
-      "letterboxd_rating": 2.59,
-      "letterboxd_url": "https://letterboxd.com/film/jumanji-open-world/"
-    },
-    {
-      "title": "Werwulf",
-      "date": "2026-12-25",
-      "platform": "Wide Release",
-      "synopsis": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-      "tmdb_id": 1421903,
-      "letterboxd_rating": 3.78,
-      "letterboxd_url": "https://letterboxd.com/film/werwulf-2026/"
-    },
-    {
-      "title": "Mr. Irrelevant",
-      "date": "2026-12-25",
-      "platform": "Wide Release",
-      "synopsis": "The last player selected in the 1983 NFL draft by the New York Giants, underdog John Tuggle defies expectations on and off the field for head coach Bill Parcells, his newfound love, and his team, proving that remarkable hope and perseverance can transcend even the greatest challenges.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
-      "tmdb_id": 1372443,
-      "letterboxd_rating": 3.74,
-      "letterboxd_url": "https://letterboxd.com/film/mr-irrelevant-2026/"
-    },
-    {
       "title": "Artificial",
       "date": "2026-12-25",
       "platform": "Wide Release",
-      "synopsis": "When a brilliant computer scientist makes an historic breakthrough, he partners with tech entrepreneur Sam Altman, which kicks off an AI arms race.",
+      "synopsis": "When brilliant computer scientist Ilya Sutskever makes an historic breakthrough, he partners with Bay Area tech entrepreneur Sam Altman, which kicks off an AI arms race.",
       "type": "theatrical",
       "poster": "https://image.tmdb.org/t/p/w154/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
       "tmdb_id": 1492198,
-      "letterboxd_rating": 3.71,
+      "letterboxd_rating": 3.72,
       "letterboxd_url": "https://letterboxd.com/film/artificial-2026/"
-    },
-    {
-      "title": "Coward",
-      "date": "2026-12-25",
-      "platform": "Wide Release",
-      "synopsis": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
-      "tmdb_id": 1437981,
-      "letterboxd_rating": 3.99,
-      "letterboxd_url": "https://letterboxd.com/film/coward-2026/"
-    },
-    {
-      "title": "Nutmeg & Mistletoe",
-      "date": "2026-12-25",
-      "platform": "Limited",
-      "synopsis": "Follows Alma, a young girl who writes to Santa asking for help after her town loses Christmas spirit. Two misfit elves are sent undercover as humans to help restore the town's holiday joy.",
-      "type": "theatrical",
-      "poster": null,
-      "tmdb_id": 1634124,
-      "letterboxd_rating": null,
-      "letterboxd_url": null
-    },
-    {
-      "title": "Irandu Vaanam",
-      "date": "2026-12-30",
-      "platform": "Wide Release",
-      "synopsis": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
-      "tmdb_id": 1318314,
-      "letterboxd_rating": 4.26,
-      "letterboxd_url": "https://letterboxd.com/film/irandu-vaanam/"
     },
     {
       "title": "Look Back",
@@ -1658,15 +554,26 @@
       "letterboxd_url": "https://letterboxd.com/film/look-back-2026/"
     },
     {
-      "title": "Apophis 2029",
+      "title": "First Flame",
       "date": "2026-12-30",
       "platform": "Limited",
-      "synopsis": "On April 13, 2029, the asteroid Apophis will pass close enough to Earth, it will be below our satellites. It will dip below and pop back out.",
+      "synopsis": "1990s, Northern California. Jesse falls in love with Meredith as a teenager, prefacing a cordial friendship that endures through the drifting of their young adult years.",
       "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/m4XqrmHjRXtsWLtxDO974LA4yIE.jpg",
-      "tmdb_id": 1286030,
+      "poster": "https://image.tmdb.org/t/p/w154/9wtw5gqDLsvarxywAjuj753OX7K.jpg",
+      "tmdb_id": 1894385,
       "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/apophis-2029/"
+      "letterboxd_url": "https://letterboxd.com/film/first-flame/"
+    },
+    {
+      "title": "Pendulum",
+      "date": "2027-01-01",
+      "platform": "Limited",
+      "synopsis": "After a shared tragedy, married couple Patrick and Abigail travel to a secluded new-age retreat in New Mexico for healing. As Abigail leans deeper into the teachings of enigmatic group leader Ella-Rose, Patrick's paranoia mounts over whether they're dealing with a cult\u2014or his own unraveling grip on reality.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
+      "tmdb_id": 1380163,
+      "letterboxd_rating": 2.29,
+      "letterboxd_url": "https://letterboxd.com/film/pendulum-2027/"
     },
     {
       "title": "Mysaa",
@@ -1678,17 +585,6 @@
       "tmdb_id": 1504630,
       "letterboxd_rating": null,
       "letterboxd_url": "https://letterboxd.com/film/mysaa/"
-    },
-    {
-      "title": "Rocky Wake",
-      "date": "2027-01-01",
-      "platform": "Limited",
-      "synopsis": "Elise, long estranged from her mother Megan, visits her as she lies on her deathbed. Her mother recounts a life-changing moment from the early 80s, her father\u2019s devastating diagnosis and a serial killer stalking the town. Elise reconstructs her mother\u2019s memories, drawing them closer as the night unfolds.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/pGv6LSJKgu1gs5oXJN5u7QwQvix.jpg",
-      "tmdb_id": 1505506,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/rocky-wake/"
     },
     {
       "title": "Tr\u00fcebadour",
@@ -1735,17 +631,6 @@
       "letterboxd_url": "https://letterboxd.com/film/billy-knight/"
     },
     {
-      "title": "Hurricanna",
-      "date": "2027-01-08",
-      "platform": "Limited",
-      "synopsis": "In an attempt to save Anna Nicole Smith's life, her devoted therapist, Khristine embarks on a 36-hour odyssey in which she unknowingly delivers the fatal blow.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/a2plpf491COUX1j3vei3wkgZmlo.jpg",
-      "tmdb_id": 1091227,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/hurricanna/"
-    },
-    {
       "title": "Rehearsals for a Revolution",
       "date": "2027-01-08",
       "platform": "Limited",
@@ -1768,9 +653,20 @@
       "letterboxd_url": "https://letterboxd.com/film/light-pillar/"
     },
     {
+      "title": "Hurricanna",
+      "date": "2027-01-08",
+      "platform": "Limited",
+      "synopsis": "In an attempt to save Anna Nicole Smith's life, her devoted therapist, Khristine embarks on a 36-hour odyssey in which she unknowingly delivers the fatal blow.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/a2plpf491COUX1j3vei3wkgZmlo.jpg",
+      "tmdb_id": 1091227,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/hurricanna/"
+    },
+    {
       "title": "Gay Guy Straight Guy Situation",
       "date": "2027-01-09",
-      "platform": "Wide Release",
+      "platform": "Limited",
       "synopsis": "Two friends find themselves in an odd situation that ultimately deepens their connection.",
       "type": "theatrical",
       "poster": "https://image.tmdb.org/t/p/w154/vKYJqioVPaYR9pJhc16urnhfsPo.jpg",
@@ -1832,6 +728,17 @@
       "tmdb_id": 1520592,
       "letterboxd_rating": null,
       "letterboxd_url": "https://letterboxd.com/film/river/"
+    },
+    {
+      "title": "A Cool Fish 3",
+      "date": "2027-01-15",
+      "platform": "Wide Release",
+      "synopsis": "In the bustling heart of Lihu, a city where cheap goods spark global empires, a single unpaid debt sets off a chain reaction of quiet catastrophes.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/y4b0h2WJ3C61pCZ1wt6CdZgivfC.jpg",
+      "tmdb_id": 1357301,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/a-cool-fish-3/"
     },
     {
       "title": "The Take",
@@ -1898,17 +805,6 @@
       "tmdb_id": 1563588,
       "letterboxd_rating": 3.69,
       "letterboxd_url": "https://letterboxd.com/film/the-red-hangar/"
-    },
-    {
-      "title": "A Cool Fish 3",
-      "date": "2027-01-15",
-      "platform": "Limited",
-      "synopsis": "In the bustling heart of Lihu, a city where cheap goods spark global empires, a single unpaid debt sets off a chain reaction of quiet catastrophes.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/y4b0h2WJ3C61pCZ1wt6CdZgivfC.jpg",
-      "tmdb_id": 1357301,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/a-cool-fish-3/"
     },
     {
       "title": "Grade A Bullsh*t",
@@ -1993,7 +889,7 @@
       "platform": "Limited",
       "synopsis": "Two strong-willed Army officers find their lives intertwined with a woman, forming a complicated love triangle.",
       "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/57CmLB4Cu90Rxx2QY6wMXf36Gar.jpg",
+      "poster": "https://image.tmdb.org/t/p/w154/bWy2gnxPaZANjZBWAuvZedrlrN3.jpg",
       "tmdb_id": 1235057,
       "letterboxd_rating": null,
       "letterboxd_url": null
@@ -2010,17 +906,6 @@
       "letterboxd_url": "https://letterboxd.com/film/lords-of-war/"
     },
     {
-      "title": "Arnie & Barney",
-      "date": "2027-01-22",
-      "platform": "Limited",
-      "synopsis": "A platoon of ants set out to save their community in the midst of a severe drought, but the hilariously inept Arnie and Barney \u2013 who are not cut out for heroics \u2013 decide to tackle the problem themselves. Their bumbling efforts lead them to uncover a shady water racket and team up with a secretive superhero mosquito. In a series of comical mishaps, they inadvertently save the meadow and become the most unlikely heroes of all.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/5PmDs2QlPas0xGgxxZM793y0XIP.jpg",
-      "tmdb_id": 1365598,
-      "letterboxd_rating": null,
-      "letterboxd_url": null
-    },
-    {
       "title": "Imposters",
       "date": "2027-01-22",
       "platform": "Limited",
@@ -2030,6 +915,17 @@
       "tmdb_id": 1439881,
       "letterboxd_rating": 3.33,
       "letterboxd_url": "https://letterboxd.com/film/imposters/"
+    },
+    {
+      "title": "Arnie & Barney",
+      "date": "2027-01-22",
+      "platform": "Limited",
+      "synopsis": "A platoon of ants set out to save their community in the midst of a severe drought, but the hilariously inept Arnie and Barney \u2013 who are not cut out for heroics \u2013 decide to tackle the problem themselves. Their bumbling efforts lead them to uncover a shady water racket and team up with a secretive superhero mosquito. In a series of comical mishaps, they inadvertently save the meadow and become the most unlikely heroes of all.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/5PmDs2QlPas0xGgxxZM793y0XIP.jpg",
+      "tmdb_id": 1365598,
+      "letterboxd_rating": null,
+      "letterboxd_url": null
     },
     {
       "title": "Iron Boy",
@@ -2054,6 +950,28 @@
       "letterboxd_url": "https://letterboxd.com/film/air-bud-returns/"
     },
     {
+      "title": "Sophocles' Electra",
+      "date": "2027-01-22",
+      "platform": "Limited",
+      "synopsis": "Electra waits for her exiled brother Orestes to avenge their murdered father, but her unyielding demand for justice threatens to perpetuate the violence consuming the House of Atreides.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/8IMB9Q3zdwWsS2wZNRZToRY2sXv.jpg",
+      "tmdb_id": 1890090,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/sophocles-electra/"
+    },
+    {
+      "title": "The Panic",
+      "date": "2027-01-22",
+      "platform": "Limited",
+      "synopsis": "New York, 1907. When Charles Barney's scheme to corner the copper market collapses, it triggers a run on the banks that nearly brings down the world economy. J.P. Morgan steps in to rescue the system \u2014 while using the crisis to add to his fortune, and facing a personal crisis involving Belle da Costa Greene, the woman who ran his library while passing as white in New York high society.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/2Xg0yHlcUHrcnQirkDYlxg2NHmW.jpg",
+      "tmdb_id": 1563758,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/the-panic/"
+    },
+    {
       "title": "The Third Parent",
       "date": "2027-01-22",
       "platform": "Limited",
@@ -2063,17 +981,6 @@
       "tmdb_id": 1206628,
       "letterboxd_rating": null,
       "letterboxd_url": "https://letterboxd.com/film/the-third-parent/"
-    },
-    {
-      "title": "The Panic",
-      "date": "2027-01-22",
-      "platform": "Limited",
-      "synopsis": "New York, 1907. When Charles Barney's scheme to corner the copper market collapses, it triggers a run on the banks that nearly brings down the world economy. J.P. Morgan steps in to rescue the system \u2014 while using the crisis to add to his fortune, and facing a personal crisis involving Belle da Costa Greene, the woman who ran his library while passing as white in New York high society.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/6PPZrFQMYshcPiKORZdRt7ZkYwq.jpg",
-      "tmdb_id": 1563758,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/the-panic/"
     },
     {
       "title": "Relentless",
@@ -2087,17 +994,6 @@
       "letterboxd_url": "https://letterboxd.com/film/relentless-2027/"
     },
     {
-      "title": "Her Monster",
-      "date": "2027-01-22",
-      "platform": "Limited",
-      "synopsis": "After surviving trauma, a teenage girl awakens a yokai guardian bound to her bloodline.  As she navigates the challenges of high school, loss, love, and an increasingly dangerous supernatural bond, the line between protector and monster begins to fade forcing her to confront the darkness within and decide who she wants to become.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/o1jCuCO19F2aSYLWz0anGXgpgSN.jpg",
-      "tmdb_id": 1886366,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/her-monster/"
-    },
-    {
       "title": "Gods Don't Give Gifts",
       "date": "2027-01-22",
       "platform": "Limited",
@@ -2105,13 +1001,13 @@
       "type": "theatrical",
       "poster": "https://image.tmdb.org/t/p/w154/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
       "tmdb_id": 1736335,
-      "letterboxd_rating": 2.33,
+      "letterboxd_rating": 2.34,
       "letterboxd_url": "https://letterboxd.com/film/gods-dont-give-gifts/"
     },
     {
       "title": "Slayground",
       "date": "2027-01-29",
-      "platform": "Wide Release",
+      "platform": "Limited",
       "synopsis": "Scare-actor \"Metal Mike\" Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in, he races to uncover the truth \u2014 even if the trail leads straight back to himself.",
       "type": "theatrical",
       "poster": "https://image.tmdb.org/t/p/w154/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
@@ -2131,17 +1027,6 @@
       "letterboxd_url": "https://letterboxd.com/film/witch-on-the-holy-night/"
     },
     {
-      "title": "The Rescue",
-      "date": "2027-01-29",
-      "platform": "Limited",
-      "synopsis": "A former rodeo cowboy takes matters into his own hands when his daughter is kidnapped for ransom. With her devoted dog by his side, he sets out to bring her home and will stop at nothing to find her.",
-      "type": "theatrical",
-      "poster": "https://image.tmdb.org/t/p/w154/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
-      "tmdb_id": 1425472,
-      "letterboxd_rating": null,
-      "letterboxd_url": "https://letterboxd.com/film/the-rescue-2027/"
-    },
-    {
       "title": "Maserati: The Brothers",
       "date": "2027-01-29",
       "platform": "Limited",
@@ -2151,6 +1036,28 @@
       "tmdb_id": 1096831,
       "letterboxd_rating": 2.62,
       "letterboxd_url": "https://letterboxd.com/film/maserati-the-brothers/"
+    },
+    {
+      "title": "The Master and Margarita",
+      "date": "2027-01-29",
+      "platform": "Limited",
+      "synopsis": "A struggling writer in 1930s Soviet Moscow finds his life transformed when a mysterious professor arrives with his bizarre entourage, including a wisecracking trickster, a deadly assassin, a vampire maid, and a giant talking black cat, turning the city upside down while exposing the hypocrisy of those in power.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/jw172VAlwfYtWNWvhVrXZPW3jGT.jpg",
+      "tmdb_id": 586353,
+      "letterboxd_rating": 3.27,
+      "letterboxd_url": "https://letterboxd.com/film/the-master-and-margarita/"
+    },
+    {
+      "title": "The Rescue",
+      "date": "2027-01-29",
+      "platform": "Limited",
+      "synopsis": "A former rodeo cowboy takes matters into his own hands when his daughter is kidnapped for ransom. With her devoted dog by his side, he sets out to bring her home and will stop at nothing to find her.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
+      "tmdb_id": 1425472,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/the-rescue-2027/"
     },
     {
       "title": "Drag",
@@ -2173,6 +1080,523 @@
       "tmdb_id": 1378746,
       "letterboxd_rating": null,
       "letterboxd_url": "https://letterboxd.com/film/the-night-of-broken-glass/"
+    },
+    {
+      "title": "C.C.C.C.: Live at Club Lower Links October 13th, 1992",
+      "date": "2027-02-01",
+      "platform": "Limited",
+      "synopsis": "Live concert recorded at Club Lower Links on October 13th, 1992",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/cLgyJ92OBYERNkQh72v33iiW1LS.jpg",
+      "tmdb_id": 1072643,
+      "letterboxd_rating": null,
+      "letterboxd_url": null
+    },
+    {
+      "title": "Samsa Essences or: The Metamorphosis",
+      "date": "2027-02-01",
+      "platform": "Limited",
+      "synopsis": "Samuel Samsa, a smooth-talking salesman with a tongue slicker than his hair, introduces his latest cosmetics lineup: perfumes, creams and oils so good that they bring out your real self, all for just \u20b11,299. Blending primitive CGI, elevator music and VHS-specific effects, Kuda Bux reconstructs a media artefact seemingly witnessed during an afternoon of hallucinatory channel-hopping: a teleshopping segment that appears to have been made just for your eyes and will now be forever lost.",
+      "type": "theatrical",
+      "poster": null,
+      "tmdb_id": 1891959,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/samsa-essences-or-the-metamorphosis/"
+    },
+    {
+      "title": "INANE FECIT",
+      "date": "2027-02-02",
+      "platform": "Limited",
+      "synopsis": "",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/xsJgjfGTn9ygX7WdpJnegMeB22D.jpg",
+      "tmdb_id": 1725017,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/inane-fecit/"
+    },
+    {
+      "title": "The VelociPastor 2",
+      "date": "2027-02-04",
+      "platform": "Limited",
+      "synopsis": "A Priest who can turn into a Dinosaur and his Hooker-Doctor-Lawyer girlfriend travel to the port city of Milan (in Italy), where they have to solve a series of murders committed by a Sex Maniac Killer at an Italian Fertility Festival. Also Soviet Spies because it\u2019s the 80s.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/aIaKfbvq7oofkuph7fQUMb4fqGo.jpg",
+      "tmdb_id": 1035190,
+      "letterboxd_rating": 3.76,
+      "letterboxd_url": "https://letterboxd.com/film/the-velocipastor-2/"
+    },
+    {
+      "title": "U/C/B/2",
+      "date": "2027-02-04",
+      "platform": "Limited",
+      "synopsis": "Tape wants to kill for the next evil",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/zQVhAxTUO2b2LalYxm1j1KvGPPs.jpg",
+      "tmdb_id": 1891494,
+      "letterboxd_rating": null,
+      "letterboxd_url": null
+    },
+    {
+      "title": "Ice Age: Boiling Point",
+      "date": "2027-02-05",
+      "platform": "Wide Release",
+      "synopsis": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat \u2013 this time joined by Baby Scrat and the enormous Jurassic Scrat \u2013 and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg",
+      "tmdb_id": 1384758,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/ice-age-boiling-point/"
+    },
+    {
+      "title": "Remain",
+      "date": "2027-02-05",
+      "platform": "Wide Release",
+      "synopsis": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+      "tmdb_id": 1425859,
+      "letterboxd_rating": 3.5,
+      "letterboxd_url": "https://letterboxd.com/film/remain-2027/"
+    },
+    {
+      "title": "The Comeback King",
+      "date": "2027-02-05",
+      "platform": "Limited",
+      "synopsis": "A country western star named Aubrey must return to college to earn his long-abandoned degree after a false rumor that he cheated on his girlfriend throws his career into free fall.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
+      "tmdb_id": 1466228,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/the-comeback-king/"
+    },
+    {
+      "title": "Kar\u014dshi",
+      "date": "2027-02-05",
+      "platform": "Limited",
+      "synopsis": "In a near-future Manhattan, corporate loyalty and cultural tradition have reshaped everyday life. When a mysterious outsider infiltrates a powerful company after a worker's death, he exposes the violent system hidden beneath its polished surface.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/baF6UbecAxa9bMfaPsqm3GWDeHW.jpg",
+      "tmdb_id": 1340208,
+      "letterboxd_rating": null,
+      "letterboxd_url": null
+    },
+    {
+      "title": "Lice",
+      "date": "2027-02-05",
+      "platform": "Limited",
+      "synopsis": "A parasitic outbreak hits a Long Island high school in the 1980s, leading to military quarantine. Students infected with an unbearable itch fight each other for survival.",
+      "type": "theatrical",
+      "poster": null,
+      "tmdb_id": 1482558,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/lice-2027/"
+    },
+    {
+      "title": "Campe\u00f3n Gabacho",
+      "date": "2027-02-05",
+      "platform": "Limited",
+      "synopsis": "Liborio, an endearing and mischievous young migrant whose only talent is taking punches. He crosses the Rio Grande to escape a harsh reality in Mexico, looking for a better life in the United States, and settles in a Latino barrio in New York City. Through his fists, his love, and his words, he faces cultural walls and prejudices that threaten his hopes, and becomes a hero in an unknown land.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/tbkid3KdR77X3PADMHn7WHb2zAb.jpg",
+      "tmdb_id": 1629064,
+      "letterboxd_rating": null,
+      "letterboxd_url": null
+    },
+    {
+      "title": "Tonight and Maybe Tomorrow",
+      "date": "2027-02-05",
+      "platform": "Limited",
+      "synopsis": "A party at the end of the world reunites two acquaintances. Taking the chance to finally have their first date, they and the rest of the party process their fears, regrets, and futures.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/fRQix2VzOKSy41n1qQX6hnFn7Sm.jpg",
+      "tmdb_id": 1473178,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/tonight-and-maybe-tomorrow/"
+    },
+    {
+      "title": "Kristina Kuzmi\u0107: Hope & Humor",
+      "date": "2027-02-07",
+      "platform": "Limited",
+      "synopsis": "A one-hour comedy special that takes audiences on a journey of hilarious personal stories paired with surprising moments of heart.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/qLRYO4AY7kIQ1wdB7kmsrSHjCAp.jpg",
+      "tmdb_id": 1825006,
+      "letterboxd_rating": null,
+      "letterboxd_url": null
+    },
+    {
+      "title": "Wishful Thinking",
+      "date": "2027-02-10",
+      "platform": "Limited",
+      "synopsis": "An ambitious game designer and a struggling musician attend a couples-therapy seminar led by mysterious twin healers, only to discover that their volatile relationship has supernatural effects on the world around them, putting entire nations at risk.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/7cTeJWSY9VS1BEqEpdhWJNydNWj.jpg",
+      "tmdb_id": 1514328,
+      "letterboxd_rating": 3.04,
+      "letterboxd_url": "https://letterboxd.com/film/wishful-thinking/"
+    },
+    {
+      "title": "Narnia: The Magician's Nephew",
+      "date": "2027-02-12",
+      "platform": "Wide Release",
+      "synopsis": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/DuNa7LRXtUKaokpMUYTQX77lE7.jpg",
+      "tmdb_id": 1147572,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/narnia-the-magicians-nephew/"
+    },
+    {
+      "title": "In a Violent Nature: Part 2",
+      "date": "2027-02-12",
+      "platform": "Wide Release",
+      "synopsis": "Johnny heads to a summer camp, where he crosses paths with a young, outcast camper who is forced to spend the night with his counselor sister and her friends at their annual end-of-season party",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/scxO00Kj3JglUyKYODEywmRM9fx.jpg",
+      "tmdb_id": 1321883,
+      "letterboxd_rating": 3.21,
+      "letterboxd_url": "https://letterboxd.com/film/in-a-violent-nature-part-2/"
+    },
+    {
+      "title": "Wife & Dog",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "Behind every great fortune lies a family willing to do anything to keep it. WIFE & DOG plunges into the seductive and treacherous world of the Fairbank family and their inner circle, where privilege is intoxicating, greed knows no bounds and succession is a blood sport. Beneath the veneer of refinement and extravagant wealth, ruthless ambition ignites an explosive battle for power, unleashing a deliciously twisted web of betrayal, violence and murder.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/aRgu6xEsq3T7LcX0t0NzV6O5eYZ.jpg",
+      "tmdb_id": 1290000,
+      "letterboxd_rating": null,
+      "letterboxd_url": null
+    },
+    {
+      "title": "Fucktoys",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "AP\u2019s got a curse and it\u2019s really fucking up her vibe.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
+      "tmdb_id": 1422008,
+      "letterboxd_rating": 3.97,
+      "letterboxd_url": "https://letterboxd.com/film/fucktoys/"
+    },
+    {
+      "title": "Ghosted",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "Councilman Jamie Blake is used to leaving women in the dust\u2014charming on the first few dates, then gone without a trace. But when he \u201cghosts\u201d Arnelle, he finds himself haunted in the most literal sense.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/xzMjSRC0DzPStS244WlDNZF1LT8.jpg",
+      "tmdb_id": 1804306,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/ghosted-2027/"
+    },
+    {
+      "title": "Cassi",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "Cassi is a waitress at a local diner whose life takes a dangerous turn when she romances a reclusive young mortician called Isaac. Their love quickly spirals into a murderous obsession, but with detectives hot on their tail, it forces Isaac to confront how much farther he's willing to go for Cassi.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/zuAP8KJg3a5iQXK2bPtnzpyRlPM.jpg",
+      "tmdb_id": 1770435,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/cassi/"
+    },
+    {
+      "title": "By the Roots",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "Madison Young, a queer gallerist and sexual revolutionary, returns to Southern Ohio to confront her past, conservative family, and emotional landmines with her partner James.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/oY8X7px74jFvO6yU3Pn3Ikgt5Ww.jpg",
+      "tmdb_id": 1514872,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/by-the-roots/"
+    },
+    {
+      "title": "That's Her",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "The story follows a corporate-climbing playboy who falls for a girl-next-door office temp and a high-powered executive. He must choose between love and advancing his career.",
+      "type": "theatrical",
+      "poster": null,
+      "tmdb_id": 1662715,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/thats-her/"
+    },
+    {
+      "title": "The Last Resort",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "A hotel executive is sent to scout a new location in the Philippines. Once there, she becomes captivated by the breathtaking scenery and the warmth of its people \u2014 and also meets Ben, a charming expatriate charter pilot.",
+      "type": "theatrical",
+      "poster": null,
+      "tmdb_id": 1337446,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/the-last-resort-2027/"
+    },
+    {
+      "title": "Vice Queen",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "Forced into a seductive world far outside her comfort zone, an undercover cop must navigate dangerous suspects, buried secrets, an old flame with a chip on his shoulder, and a deadly investigation that could make her the next victim.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/aoJC3zQM7jNKX2lmw9Cc5zCw2vJ.jpg",
+      "tmdb_id": 1885622,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/vice-queen/"
+    },
+    {
+      "title": "Slay Day",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "On Friday the 13th, 1987, in the picture-perfect town of Belle Falls, six teens prepare for their biggest night of the year: the Sadie Hawkins dance. But when the town exhumes the body of the real Sadie Hawkins to unravel the truth behind her killing spree fifty years earlier, a malevolent force returns to the town.",
+      "type": "theatrical",
+      "poster": null,
+      "tmdb_id": 1592312,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/slay-day/"
+    },
+    {
+      "title": "HerStory: The Sister Dawkins Story",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "Sister Dawkins is featured in her own film, picking up where she finished after the first Sisters film as we follow her mission story.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/yERy5CYn67LvO3h1p9B3tqiSP2K.jpg",
+      "tmdb_id": 1827921,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/herstory-the-sister-dawkins-story/"
+    },
+    {
+      "title": "If You Should Leave Before Me",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "Mark and Joshua, a married couple, face a devastating loss that strains their relationship. To escape grief, they focus on their unconventional jobs as guides for the recently deceased, leading them to the afterlife.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/jNyiyFoQLYbtg9zmfiChwYNqrFS.jpg",
+      "tmdb_id": 1491387,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/if-you-should-leave-before-me/"
+    },
+    {
+      "title": "Patti Smith: Year of Horses",
+      "date": "2027-02-12",
+      "platform": "Limited",
+      "synopsis": "Captures a full live run-through of Patti Smith's 1975 album Horses, filmed at Los Angeles's Wiltern Theater, paired with backstage footage.",
+      "type": "theatrical",
+      "poster": null,
+      "tmdb_id": 1893613,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/patti-smith-year-of-horses/"
+    },
+    {
+      "title": "Chase: A Documentary",
+      "date": "2027-02-14",
+      "platform": "Limited",
+      "synopsis": "An intimate biographical look at Chase Pulumbarit, exploring his reality navigating an open bisexual identity, long before stepping into the local independent entertainment landscape. Driven by a deep, heartbreaking sense of isolation, the narrative captures the suffocating weight of expectations while living a truth he fears might break them.  The story dives into the profound loneliness of his daily life, tracing the bittersweet reality of staying authentic in a world that feels emotionally distant. It follows his fragile, late-night hustle as an unsigned dreamer, capturing the quiet despair of pouring his entire heart and pain into a blank screen, terrified that his voice will never be heard, and that he will always be left waiting at the doorstep of his dreams.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/b1TTF5hpeqzF2wheKmcs4qUvdZQ.jpg",
+      "tmdb_id": 1796903,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/chase-a-documentary/"
+    },
+    {
+      "title": "CoComelon: The Movie",
+      "date": "2027-02-19",
+      "platform": "Limited",
+      "synopsis": "JJ embarks on the biggest adventure of his life: Kindergarten. But when, on his first day at school, JJ discovers that his beloved stuffed bear Boba has gone missing, JJ and his friends Cody, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony, who has created a world with one rule: No singing.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/hLkIFdfDq0LuHDfRUzSU2DRiPW4.jpg",
+      "tmdb_id": 1480503,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/cocomelon-the-movie/"
+    },
+    {
+      "title": "Run Amok",
+      "date": "2027-02-19",
+      "platform": "Limited",
+      "synopsis": "Meg, an amateur harpist and professional teacher's pet, decides to stage a musical reenactment of the tragedy that took place at her high school ten years ago\u2014while the adults do all they can to stop her.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/rdp7uoNNsmVQDkNL8Cu21zbQ4C4.jpg",
+      "tmdb_id": 1479852,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/run-amok-2027/"
+    },
+    {
+      "title": "Bola",
+      "date": "2027-02-19",
+      "platform": "Limited",
+      "synopsis": "A couple reconnect with an old school acquaintance \u2013 apparently randomly \u2013 and offer to take him in.",
+      "type": "theatrical",
+      "poster": null,
+      "tmdb_id": 1545083,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/bola-2027/"
+    },
+    {
+      "title": "Babies",
+      "date": "2027-02-19",
+      "platform": "Limited",
+      "synopsis": "Struggling with the decision of whether or not to bring a child into the world, Annie and her husband Aaron become instant co-parents when their newly-divorced friend moves into their home with her 4-year-old. An ensemble comedy drama about the journey to parenthood... or not.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/qthjxiZ2cNvyQvVbbJz6rfUCEgk.jpg",
+      "tmdb_id": 1537546,
+      "letterboxd_rating": 3.4,
+      "letterboxd_url": "https://letterboxd.com/film/babies/"
+    },
+    {
+      "title": "Dao",
+      "date": "2027-02-19",
+      "platform": "Limited",
+      "synopsis": "A family weaves the threads of a heritage that travels between worlds. Joy and pain, memory and transmission. A wedding in France, a commemorative ceremony in Guinea-Bissau. Two celebrations, organically intertwined through bodies and time, leading to a rebirth.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/ehsdt10j3GBcQWlzUb00egBqHYh.jpg",
+      "tmdb_id": 1135582,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/dao/"
+    },
+    {
+      "title": "The Mark",
+      "date": "2027-02-19",
+      "platform": "Limited",
+      "synopsis": "When underground operative Eden has her cover blown, she pins her notorious secret identity on the closest, easiest target: unsuspecting single dad Ben. Now with federal agents, the CIA, and a network of contract killers after him, Eden must keep Ben alive long enough to figure out who\u2019s behind her betrayal. But as bullets fly and mayhem ensues, Ben proves himself more useful than Eden first thought \u2013 and she might need him more than she ever expected.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/7TOeBgcY8QD28wCtrAgDrYoBI76.jpg",
+      "tmdb_id": 1472837,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/the-mark-2027/"
+    },
+    {
+      "title": "Only Good Feelings",
+      "date": "2027-02-19",
+      "platform": "Limited",
+      "synopsis": "Benny is haunted by guilt after his fiance dies in a car accident. In his spiral, he reconnects with Kam, a troubled childhood friend who pulls him into robbery and fraud, a desperate plan to flee to Mexico and leave their lives behind.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/dPqBWCCxN4mHdHFFK6SbMd0it9L.jpg",
+      "tmdb_id": 1726143,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/only-good-feelings/"
+    },
+    {
+      "title": "Four Down",
+      "date": "2027-02-19",
+      "platform": "Limited",
+      "synopsis": "Chronicles Nick Schuyler's dramatic rescue by the US Coast Guard 43 hours after a boating accident in the Gulf of Mexico that took the lives of NFL players Marquis Cooper, Corey Smith, and Schulyer's best friend, Will Bleakley.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/jHazWTFhiG6NTsIMS6QCeVjiDmH.jpg",
+      "tmdb_id": 1439667,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/four-down/"
+    },
+    {
+      "title": "Peter Is Here: Discovering the Origins",
+      "date": "2027-02-19",
+      "platform": "Limited",
+      "synopsis": "Follow Chris Pratt as he explores the burial place and history of St. Peter beneath St. Peter's Basilica.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/rGBE3bqkQF5zrSQGheytZO7szJq.jpg",
+      "tmdb_id": 1799136,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/peter-is-here-discovering-the-origins/"
+    },
+    {
+      "title": "Home of the Wolves",
+      "date": "2027-02-19",
+      "platform": "Limited",
+      "synopsis": "The epic tale of Eve Thompson and Dean Dove, two young lovers with a shared supernatural struggle that forces them to choose between their true nature or each other.",
+      "type": "theatrical",
+      "poster": null,
+      "tmdb_id": 1892613,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/home-of-the-wolves/"
+    },
+    {
+      "title": "Rascal Does Not Dream of a Dear Friend",
+      "date": "2027-02-21",
+      "platform": "Limited",
+      "synopsis": "Faced with the truth about Miori and Touko Kirishima, Sakuta must make a choice.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/r9dM8DnN4odN4eV1D92Tc5SS4Ic.jpg",
+      "tmdb_id": 1553200,
+      "letterboxd_rating": 3.73,
+      "letterboxd_url": "https://letterboxd.com/film/rascal-does-not-dream-of-a-dear-friend/"
+    },
+    {
+      "title": "The Pluto 2017 Incident",
+      "date": "2027-02-21",
+      "platform": "Limited",
+      "synopsis": "Sonic\u2019s alive only shadow knuckles Amy and tails are dead",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/c1SH7n9rMj0tIC0BpaIlqqH1ftA.jpg",
+      "tmdb_id": 1891503,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/the-pluto-2017-incident/"
+    },
+    {
+      "title": "K-POP: The Debut",
+      "date": "2027-02-26",
+      "platform": "Limited",
+      "synopsis": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
+      "tmdb_id": 1517333,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/k-pop-the-debut/"
+    },
+    {
+      "title": "Live Like That",
+      "date": "2027-02-26",
+      "platform": "Limited",
+      "synopsis": "Based on an inspiring story about a family whose faith is tested by an unimaginable loss, and what they choose to do next, in the midst of grief, they make a surprising decision. Instead of responding with anger, they choose forgiveness and set out to help heal a divided community. What begins as private heartbreak becomes a broader movement of hope and connection, showing how faith, love, and unity can bring light even to the darkest moments.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/sMuftfrHQjORPWW4YdoHu9CGMuC.jpg",
+      "tmdb_id": 1657967,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/live-like-that/"
+    },
+    {
+      "title": "Winter Ball",
+      "date": "2027-02-26",
+      "platform": "Limited",
+      "synopsis": "A minor league pitcher is about to get called up to the big leagues - or so he thinks. Instead, he's sent to the Dominican Republic to play Winter Ball where he finds his baseball heart and so much more.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/uEyEp1YGW6MMmKlnPtPZUcFZyER.jpg",
+      "tmdb_id": 1249353,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/winter-ball/"
+    },
+    {
+      "title": "Seekers of Infinite Love",
+      "date": "2027-02-26",
+      "platform": "Limited",
+      "synopsis": "Kayla Bachman, an author who struggles with emotional connection, Zach Bachman, a lawyer who dreams of being a folk singer and Wes Bachman, a graphic novelist / gambling & pill addict, meet to discuss their younger sister Scarlett who joined a cult in Kentucky. Zach and his dysfunctional and absent parents have hired cult deprogrammer Rick Delacroix to help them rescue Scarlett. They embark on a roadtrip to save their sister, and bring their family together.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/o5a58tBzBykzBjDqRhkeeqMLPlw.jpg",
+      "tmdb_id": 1616408,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/seekers-of-infinite-love/"
+    },
+    {
+      "title": "Marilyn Minter: Pretty/Dirty",
+      "date": "2027-02-26",
+      "platform": "Limited",
+      "synopsis": "Visual artist Marilyn Minter has been a major creative voice since the 1970s. Despite her undeniable talent, her provocative style\u2014often blurring the lines between pornographic and commercial\u2014has kept her at arm\u2019s length from the art world\u2019s inner sanctum. Marilyn\u2019s steadfast commitment to her own creative instincts has carried her through eras of success and rejection and into the present, where she has become known for capturing cultural icons like Lizzo, Jane Fonda, Pamela Anderson, Monica Lewinsky, and many others. As the public appetite catches up to Marilyn\u2019s vision, will the establishment\u2019s gatekeepers finally accept her?",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/pAlCQIYyVqYZahTkrHYZde0LA9l.jpg",
+      "tmdb_id": 1503865,
+      "letterboxd_rating": null,
+      "letterboxd_url": null
+    },
+    {
+      "title": "Emu's Revenge",
+      "date": "2027-02-27",
+      "platform": "Limited",
+      "synopsis": "After being called about a case of missing crops, Le Investigator finds himself in Western Australia in the aftermath of the Great Emu War, and his  work may prove to be cut out for him.",
+      "type": "theatrical",
+      "poster": "https://image.tmdb.org/t/p/w154/6BnTD32WftcYqscqhtU34i78vTi.jpg",
+      "tmdb_id": 1884701,
+      "letterboxd_rating": null,
+      "letterboxd_url": "https://letterboxd.com/film/emus-revenge/"
     }
   ]
 }
